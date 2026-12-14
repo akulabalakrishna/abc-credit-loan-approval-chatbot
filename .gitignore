@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Training dataset & experimental / extra model binaries
+data/training_data.csv
+data/stress/
+models/*.joblib
+!models/model.joblib
+models/challenger/
+reports/accuracy_push_checkpoints/
+reports/word_qa/
+
+# Local runtime logs, secrets & temporary artifacts
+logs/*
+!logs/.gitkeep
+.streamlit/secrets.toml
+.streamlit/secrets.setup.toml
+.env
+.env.local
+.neon
+deployment-retired/
+
+# OS / editors / Office temp files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+~$*

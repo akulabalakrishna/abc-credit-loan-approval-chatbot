@@ -1,0 +1,210 @@
+Loaded 108,423 raw rows x 17 columns; 1 fully blank row(s) dropped -> 108,422 rows
+
+==================================================================================================== 
+COLUMN PROFILE
+====================================================================================================
+
+[ID] dtype=int64 | missing=0 (0.0%) | unique=108,422 | min=1.0 max=108,422.0 median=54,211.5
+   top10: {'1': 1, '2': 1, '3': 1, '4': 1, '5': 1, '6': 1, '7': 1, '8': 1, '9': 1, '10': 1}
+
+[Qualifications] dtype=str | missing=25 (0.023%) | unique=6
+   top10: {'OTHERS': 33018, 'HSC': 26790, 'GRAD': 20468, 'SSC': 11853, 'UG': 8432, 'PG': 7836}
+
+[Employment_Type] dtype=str | missing=27 (0.025%) | unique=8
+   top10: {'SEP': 38363, 'SAL': 33479, 'AGR': 21050, 'NREGI': 14102, 'STU': 753, 'NPP': 505, 'PEN': 135, 'NONEARNMEM': 8}
+
+[Age] dtype=float64 | missing=19 (0.018%) | unique=52 | min=18.0 max=69.0 median=32.0
+   top10: {'24.0': 5477, '23.0': 5188, '22.0': 5007, '21.0': 4873, '25.0': 4746, '26.0': 4426, '27.0': 4237, '28.0': 4103, '29.0': 3835, '31.0': 3444}
+
+[Pincode] dtype=str | missing=0 (0.0%) | unique=13,999
+   top10: {'855101': 265, '244001': 157, '202001': 148, '457661': 142, '201301': 133, '635109': 132, '250002': 129, '560068': 127, '231001': 124, '742135': 121}
+
+[Gender] dtype=str | missing=0 (0.0%) | unique=2
+   top10: {'Male': 83034, 'Female': 25388}
+
+[Product_Code] dtype=str | missing=0 (0.0%) | unique=4
+   top10: {'MC': 51673, 'SC': 36819, 'MO': 16477, 'EB': 3453}
+
+[Loan_Amount] dtype=int64 | missing=0 (0.0%) | unique=52,527 | min=16,569.0 max=286,847.0 median=90,075.0
+   top10: {'100000': 114, '98000': 102, '99500': 98, '99000': 96, '95000': 92, '80000': 91, '101000': 90, '98500': 90, '96500': 90, '90000': 85}
+
+[LTV] dtype=float64 | missing=0 (0.0%) | unique=6,619 | min=0.0 max=99.6 median=81.33
+   top10: {'85.0': 362, '84.99': 345, '84.97': 345, '84.98': 331, '84.96': 311, '84.95': 277, '84.94': 273, '84.92': 227, '84.93': 224, '84.91': 204}
+
+[Resident_Type] dtype=str | missing=19 (0.018%) | unique=3
+   top10: {'O': 103129, 'R': 5114, 'L': 160}
+
+[Net_salary] dtype=float64 | missing=23 (0.021%) | unique=913 | min=0.0 max=980,000.0 median=30,000.0
+   top10: {'35000.0': 17382, '25000.0': 15438, '30000.0': 14131, '40000.0': 6360, '45000.0': 6081, '28000.0': 5233, '20000.0': 4498, '32000.0': 3718, '50000.0': 3014, '38000.0': 2212}
+
+[Final_Tier] dtype=str | missing=22 (0.02%) | unique=7
+   top10: {'07 Rural': 72394, '06 Semi-Urban': 21509, '05 Urban': 6012, '02 Megapolis (B)': 3662, '04 Metro': 2859, '03 Large Metro': 1283, '01 Megapolis (A)': 681}
+
+[Make_Code] dtype=str | missing=3 (0.003%) | unique=12
+   top10: {'JUPITER': 21048, 'APACHE': 20354, 'RAIDER': 18771, 'MOPEDS': 16476, 'NTORQ': 12143, 'SPORT': 6115, 'RADEON': 5153, 'ZEST': 3618, 'TVS': 3452, 'CITY PLUS': 668}
+
+[Model_Description] dtype=str | missing=3 (0.003%) | unique=87
+   top10: {'TVS RAIDER DISC BSVI': 12180, 'APACHE RTR 160 2V RM DISC BSVI': 8870, 'TVS XL 100 HD ITS BSVI': 8699, 'TVS SPORT ES BSVI - U559': 4966, 'JUPITER 125 BSVI - DISC': 4852, 'NTORQ 125 DISC â€“ RACE EDITION BSVI': 4370, 'JUPITER BSVI - AOL': 4237, 'APACHE RTR 160 2V RM DISC BT BSVI': 3850, 'NTORQ 125 DISC - SUPER SQUAD EDITION BSVI': 3845, 'TVS XL 100 HD ITS BSVI - WINNER EDITION': 3494}
+
+[Model_Variant] dtype=str | missing=3 (0.003%) | unique=21
+   top10: {'RAIDER': 18771, 'XL 100CC': 16476, '160 DISC': 16363, '125 CC': 12143, '110 CC': 11215, 'SPORT': 6115, 'RADEON': 5153, '125 CC DISC': 4852, 'SCOOTY': 3618, 'EBIKE': 3452}
+
+[PAST_LOANS_ACTIVE] dtype=str | missing=0 (0.0%) | unique=2
+   top10: {'NO_PAST_LOANS': 57696, 'PAST_LOANS_ACTIVE': 50726}
+
+[Decision] dtype=str | missing=0 (0.0%) | unique=2
+   top10: {'APPROVED': 102724, 'DECLINED': 5698}
+
+Profiled 17 columns.
+
+==================================================================================================== 
+DATA-DICTIONARY VIOLATIONS
+====================================================================================================
+  Age_outside_18_60: 1105
+  Age_missing_or_non_numeric: 19
+  Pincode_not_6_digits: 0
+  LTV_outside_0_100: 0
+  LTV_equals_0: 65
+  Loan_Amount_le_0: 0
+  Net_salary_le_0: 626
+  Qualifications_codes_not_in_dictionary: {}
+  Employment_Type_codes_not_in_dictionary: {}
+  Gender_codes_not_in_dictionary: {}
+  Product_Code_codes_not_in_dictionary: {}
+  Resident_Type_codes_not_in_dictionary: {}
+  Final_Tier_codes_not_in_dictionary: {}
+  PAST_LOANS_ACTIVE_codes_not_in_dictionary: {}
+  Decision_codes_not_in_dictionary: {}
+
+==================================================================================================== 
+BASELINE DATA FACTS (computing baseline CV AUCs, ~1 min)
+====================================================================================================
+  [Confirmed] Class imbalance
+               claimed: 5,698 of 108,422 DECLINED (5.3%)
+               observed: 5,698 of 108,422 (5.26%)
+  [Confirmed] Approve-all accuracy
+               claimed: 94.7%
+               observed: 94.74%
+  [Confirmed] Last row fully blank
+               claimed: yes
+               observed: last row blank=True; fully blank rows=1
+  [Confirmed] Age loads as text (one blank string)
+               claimed: object dtype, 1 blank string
+               observed: default pandas dtype=object; whitespace-only Age=1; blank-or-whitespace Age=20
+  [Confirmed] Applicants aged 61-69
+               claimed: 1,105
+               observed: 1,105 (age range 18-69; <18: 0, >60: 1105)
+  [Confirmed] Net_salary = 0
+               claimed: 626 rows
+               observed: 626
+  [Confirmed] Net_salary max
+               claimed: 980,000
+               observed: 980,000
+  [Confirmed] LTV = 0
+               claimed: 65 rows
+               observed: 65
+  [Confirmed] 20-28 missing values in several columns
+               claimed: 20-28 per column
+               observed: 6 columns with 19-27 missing; also 3 vehicle columns with 3 missing (New): Qualifications=25, Employment_Type=27, Age=19, Resident_Type=19, Net_salary=23, Final_Tier=22, Make_Code=3, Model_Description=3, Model_Variant=3
+  [Confirmed] '125 CC DISC' vs '125CC DISC'
+               claimed: both spellings present
+               observed: '125 CC DISC'=4852, '125CC DISC'=3337
+  [Wrong    ] Duplicate rows ignoring ID
+               claimed: 12
+               observed: 13 with forced dtypes (default read_csv gives 12: mixed-type Age hides one)
+  [Wrong    ] Identical features, opposite labels
+               claimed: 2 rows
+               observed: 3 feature group(s), 8 rows with forced dtypes (default read_csv finds 2 groups)
+  [Confirmed] Pincode unique values
+               claimed: ~14,000
+               observed: 13,999
+  [Confirmed] Each Pincode maps to one Final_Tier
+               claimed: yes
+               observed: pincodes with >1 tier = 0
+  [Confirmed] Rare categories
+               claimed: NONEARNMEM 8, SCOOTY 9, '165 CC' 1
+               observed: NONEARNMEM=8, SCOOTY=9, 165 CC=1
+  [Confirmed] LTV decile decline rate
+               claimed: 0.6% lowest -> 14.7% highest
+               observed: 0.6% -> 14.7%
+  [Confirmed] LTV alone ROC-AUC
+               claimed: 0.73
+               observed: 0.736
+  [Confirmed] PAST_LOANS_ACTIVE declined less
+               claimed: 4.2% vs 6.2%
+               observed: 4.2% vs 6.2%
+  [Confirmed] Gender shows no effect
+               claimed: 5.3% vs 5.2%
+               observed: Male 5.2% vs Female 5.3%
+  [Wrong    ] Loan_Amount is 2nd strongest signal (after LTV)
+               claimed: yes
+               observed: rank 3: LTV=0.732, Pincode=0.649, Loan_Amount=0.615 (Pincode is 2nd; Loan_Amount is 2nd among non-location fields)
+  [Wrong    ] Baseline GB 5-fold AUC, all fields
+               claimed: 0.759
+               observed: ROC-AUC 0.771, PR-AUC 0.161 (HistGB, 15 features)
+  [Wrong    ] Baseline GB 5-fold AUC, 6 fields
+               claimed: 0.754
+               observed: ROC-AUC 0.765, PR-AUC 0.154 with top-6 by single-feature CV AUC: ['LTV', 'Pincode', 'Loan_Amount', 'Model_Description', 'Model_Variant', 'Make_Code']
+  [New      ] Single-feature CV ROC-AUC ranking
+               claimed: -
+               observed: LTV=0.732, Pincode=0.649, Loan_Amount=0.615, Model_Description=0.563, Model_Variant=0.561, Make_Code=0.559, PAST_LOANS_ACTIVE=0.550, Age=0.541, Product_Code=0.528, Qualifications=0.525, Net_salary=0.523, Final_Tier=0.512, Employment_Type=0.507, Resident_Type=0.503, Gender=0.496
+
+==================================================================================================== 
+EXTRA CHECKS
+====================================================================================================
+  whitespace_padded_cells: {}
+  case_or_spacing_variants: {'Model_Variant': {'125CCDISC': {'125 CC DISC': 4852, '125CC DISC': 3337}}, 'Model_Variant__groups': 1, 'Model_Variant__rows': 8189}
+  make_codes_with_multiple_products: {}
+  rows_product_differs_from_make_majority: 0
+  ebike_variant_not_EB: 0
+  EB_product_not_ebike_variant: 1
+  salary_by_employment: {'AGR': {'rows': 21050, 'median': 30000.0, 'max': 750000.0}, 'NONEARNMEM': {'rows': 8, 'median': 0.0, 'max': 24000.0}, 'NPP': {'rows': 505, 'median': 30000.0, 'max': 100000.0}, 'NREGI': {'rows': 14102, 'median': 30000.0, 'max': 850000.0}, 'PEN': {'rows': 135, 'median': 30000.0, 'max': 450000.0}, 'SAL': {'rows': 33479, 'median': 30000.0, 'max': 980000.0}, 'SEP': {'rows': 38363, 'median': 33650.0, 'max': 900000.0}, 'STU': {'rows': 753, 'median': 0.0, 'max': 60000.0}}
+  STU_or_NONEARNMEM_salary_gt_50k: 1
+  STU_age_gt_30: 3
+  PEN_age_lt_40: 3
+  Net_salary_gt_500k: 25
+  Net_salary_lt_5000_nonzero: 261
+  LTV_gt_95: 830
+  LTV_gt_100: 0
+  decline_rate_LTV_gt_95_pct: 19.4
+  decline_rate_LTV_le_95_pct: 5.15
+  implied_vehicle_value: {'min': 50001.13947128532, 'p1': 54044.838801257116, 'median': 116575.81764122895, 'p99': 175141.2429378531, 'max': 363111.51736745884}
+  implied_vehicle_value_lt_20k: 0
+  implied_vehicle_value_gt_1m: 0
+  loan_to_monthly_salary_gt_20x: 229
+  near_duplicate_rows_all_but_loan_ltv: 775
+  near_duplicate_rows_with_conflicting_labels: 77
+  id_order: {'spearman_rho': 0.0085, 'p_value': 0.005164624513565012, 'id_alone_auc': 0.511, 'decline_rate_by_id_decile_pct': [5.03, 5.17, 4.98, 5.07, 5.53, 5.43, 4.66, 5.43, 5.11, 6.14], 'id_unique': True, 'id_is_1_to_n': True}
+  model_descriptions_with_multiple_makes: 0
+  rare_categories_lt_10_rows: {'Qualifications': {}, 'Employment_Type': {'NONEARNMEM': 8}, 'Product_Code': {}, 'Resident_Type': {}, 'Final_Tier': {}, 'Make_Code': {'SCOOTY': 9}, 'Model_Variant': {'SCOOTY PEP PLUS': 9, '165 CC': 1}}
+  model_description_unique: 87
+  model_description_singletons: 5
+  pincode_singletons: 2971
+
+==================================================================================================== 
+ISSUES TABLE
+====================================================================================================
+  Class imbalance (accuracy misleading)         rows=  5,698
+  Fully blank trailing row                      rows=      1
+  Age stored as text / blank string             rows=     19
+  Age outside policy 18-60                      rows=  1,105
+  Missing values                                rows=    144
+  Net_salary = 0                                rows=    626
+  Net_salary extreme outliers                   rows=     25
+  LTV = 0 (impossible for a loan)               rows=     65
+  LTV > 100                                     rows=      0
+  Case/spacing label variants                   rows=  8,189
+  Exact duplicate rows (ignoring ID)            rows=     13
+  Identical features with opposite labels       rows=      8
+  High-cardinality Pincode                      rows= 13,999
+  High-cardinality Model_Description            rows=     87
+  Rare categories (<10 rows)                    rows=     27
+  Low non-zero salary / loan >20x monthly salary rows=    261
+  Product_Code vs Make_Code/Variant mismatch    rows=      1
+  Students/non-earners with salary > 50k        rows=      1
+  LTV > 95 (very high leverage)                 rows=    830
+  Implausible implied vehicle value             rows=      0
+  Near-duplicates (all equal but Loan/LTV)      rows=    775
+  ID-order leakage                              rows=      0
+
+Wrote C:\Mini_Project agentic ai ASS-1\reports\audit_profile.json and C:\Mini_Project agentic ai ASS-1\reports\data_issues_draft.md

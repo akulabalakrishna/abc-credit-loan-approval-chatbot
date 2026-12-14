@@ -1,0 +1,14 @@
+{
+  "report_ltv_deciles.png": {
+    "source": "training_data.csv through eda.load_clean and decline_table",
+    "rows": 108409,
+    "declines": 5698,
+    "first_decile_rate": 0.5716920239741816,
+    "last_decile_rate": 14.699352451433857
+  },
+  "report_field_auc.png": {
+    "source": "reports/field_ranking.csv",
+    "refitted_models": false
+  },
+  "note": "Report-specific layouts; original multi-panel EDA figures are retained. No holdout rescoring or trained-model change."
+}

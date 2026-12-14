@@ -1,0 +1,92 @@
+{
+  "verified_at": "2026-11-30T08:56:28.708197+00:00",
+  "archive_sha256": "2dcd43a9a6cca0e1808284d8f425673110968416669188bd728239199dbaf4f5",
+  "manifest_hashes_verified": true,
+  "private_file_exclusions_verified": true,
+  "clean_extraction": true,
+  "python": "3.11.9",
+  "venv": true,
+  "pip_check": "No broken requirements found.",
+  "pinned_dependency_versions_verified": 106,
+  "frozen_model_and_supplied_csv_hashes_verified": true,
+  "tests": "124 passed, 21 warnings in 74.87s (0:01:14)",
+  "real_data_scenarios": [
+    {
+      "case": "approve",
+      "decision": "approve",
+      "probability": 0.018585035584063922,
+      "source": "model",
+      "verification_required": false,
+      "verification_codes": []
+    },
+    {
+      "case": "decline",
+      "decision": "decline",
+      "probability": 0.1765415139480126,
+      "source": "model",
+      "verification_required": false,
+      "verification_codes": []
+    },
+    {
+      "case": "approve_with_verification",
+      "decision": "approve",
+      "probability": 0.04449198060965277,
+      "source": "policy+model",
+      "verification_required": true,
+      "verification_codes": [
+        "NO_OWN_INCOME"
+      ]
+    }
+  ],
+  "streamlit_health": true,
+  "chrome_browser": {
+    "browser": "Chrome 158.0.8127.37",
+    "runs": [
+      {
+        "case": "approve",
+        "viewport": "1440x900",
+        "submit_to_result_ms": 505.7,
+        "suite_active_around_measurement": null
+      },
+      {
+        "case": "decline",
+        "viewport": "1440x900",
+        "submit_to_result_ms": 410.1,
+        "suite_active_around_measurement": null
+      },
+      {
+        "case": "approve_with_verification",
+        "viewport": "1440x900",
+        "submit_to_result_ms": 425.2,
+        "suite_active_around_measurement": null
+      },
+      {
+        "case": "approve",
+        "viewport": "390x844",
+        "submit_to_result_ms": 393.7,
+        "suite_active_around_measurement": null
+      },
+      {
+        "case": "decline",
+        "viewport": "390x844",
+        "submit_to_result_ms": 408.9,
+        "suite_active_around_measurement": null
+      },
+      {
+        "case": "approve_with_verification",
+        "viewport": "390x844",
+        "submit_to_result_ms": 443.2,
+        "suite_active_around_measurement": null
+      }
+    ],
+    "audit_rows_verified": 6,
+    "history": "Collapsed by default. Opening the panel showed the masked transcript in all six journeys.",
+    "admin": "Signed-out data hidden, wrong password rejected, masked sessions and internal metrics visible after sign-in."
+  },
+  "passed": true,
+  "archive_bytes": 34702283,
+  "archive_verified_at": "2026-11-30T09:02:08.747Z",
+  "application_test_archive_sha256": "3dd9319412ea6600ef58e86862723e53dae1517d277da0d6cba4ffb2a6dfc87c",
+  "application_evidence_unchanged": true,
+  "compact_demo_playback_verified": true
+}

@@ -1,0 +1,87 @@
+{
+  "created": "2026-11-21",
+  "best_challenger": "d",
+  "ranked_by_oof_logloss": [
+    "d",
+    "b",
+    "c",
+    "a"
+  ],
+  "models": {
+    "a": {
+      "kind": "a",
+      "params": {
+        "learning_rate": 0.011621414680620553,
+        "num_leaves": 37,
+        "min_child_samples": 263,
+        "colsample_bytree": 0.31512799380119094,
+        "subsample": 0.590736938820377,
+        "reg_alpha": 0.0013957597165361315,
+        "reg_lambda": 0.0011585759310287764,
+        "min_split_gain": 0.2678613281424589,
+        "cat_smooth": 1.7943717645134578,
+        "min_data_per_group": 40,
+        "n_estimators": 834
+      },
+      "best_cv_logloss": 0.17931045100137316,
+      "n_trials": 60,
+      "trial_states": {
+        "PRUNED": 37,
+        "COMPLETE": 23
+      },
+      "seconds": 579.2,
+      "oof_logloss": 0.17913092765111718
+    },
+    "b": {
+      "kind": "b",
+      "params": {
+        "learning_rate": 0.01073547179032028,
+        "num_leaves": 17,
+        "min_child_samples": 402,
+        "colsample_bytree": 0.46403940855628273,
+        "subsample": 0.5130448773994073,
+        "reg_alpha": 0.6036037250900764,
+        "reg_lambda": 0.014512303962296533,
+        "min_split_gain": 0.07114133491612298,
+        "cat_smooth": 1.53465192472844,
+        "min_data_per_group": 141,
+        "n_estimators": 748
+      },
+      "best_cv_logloss": 0.17796817738673246,
+      "n_trials": 60,
+      "trial_states": {
+        "COMPLETE": 38,
+        "PRUNED": 22
+      },
+      "seconds": 850.6,
+      "oof_logloss": 0.17792566979339325
+    },
+    "c": {
+      "kind": "c",
+      "params": {
+        "depth": 6,
+        "learning_rate": 0.042601457381983523,
+        "l2_leaf_reg": 27.05166881899929,
+        "random_strength": 3.5503048581283085,
+        "bagging_temperature": 0.9394989415641891,
+        "min_data_in_leaf": 107,
+        "iterations": 772
+      },
+      "best_cv_logloss": 0.17843021785899355,
+      "n_trials": 9,
+      "trial_states": {
+        "COMPLETE": 9
+      },
+      "seconds": 2994.0,
+      "oof_logloss": 0.17810934397705921
+    },
+    "d": {
+      "kind": "d",
+      "members": [
+        "b",
+        "c"
+      ],
+      "oof_logloss": 0.17757608728953203
+    }
+  }
+}

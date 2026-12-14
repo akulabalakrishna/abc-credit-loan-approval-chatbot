@@ -1,0 +1,236 @@
+{
+  "verified_at": "2026-11-18T07:18:39.696Z",
+  "browser": "Chrome 157.0.8103.79 on Windows",
+  "viewports": [
+    "1440x900",
+    "390x844"
+  ],
+  "scope": "Five automated runs for each supplied case at each viewport. No human completion observations.",
+  "measurement": "Browser performance clock from click capture to the first animation frame containing the decision, next steps and any verification message.",
+  "checks": [
+    "Active prompts",
+    "Pincode password entry and masked summary",
+    "Same-source price edit retained down payment",
+    "Binary result and separate verification panel",
+    "Restart returned to first question",
+    "No page-level horizontal overflow",
+    "Keyboard focus visible",
+    "Protected Admin rendered masked data after authentication"
+  ],
+  "sqlite": {
+    "completed_sessions": 30,
+    "valid_masked_pincode_events": 30,
+    "verification_hits": 10
+  },
+  "runs": [
+    {
+      "alias": "approve",
+      "viewport": "1440x900",
+      "submit_to_result_ms": 1743.2,
+      "first_observed_submit": true
+    },
+    {
+      "alias": "approve",
+      "viewport": "1440x900",
+      "submit_to_result_ms": 262.2,
+      "first_observed_submit": false
+    },
+    {
+      "alias": "approve",
+      "viewport": "1440x900",
+      "submit_to_result_ms": 262.7,
+      "first_observed_submit": false
+    },
+    {
+      "alias": "approve",
+      "viewport": "1440x900",
+      "submit_to_result_ms": 262.3,
+      "first_observed_submit": false
+    },
+    {
+      "alias": "approve",
+      "viewport": "1440x900",
+      "submit_to_result_ms": 262,
+      "first_observed_submit": false
+    },
+    {
+      "alias": "decline",
+      "viewport": "1440x900",
+      "submit_to_result_ms": 279.7,
+      "first_observed_submit": false
+    },
+    {
+      "alias": "decline",
+      "viewport": "1440x900",
+      "submit_to_result_ms": 261.7,
+      "first_observed_submit": false
+    },
+    {
+      "alias": "decline",
+      "viewport": "1440x900",
+      "submit_to_result_ms": 277.6,
+      "first_observed_submit": false
+    },
+    {
+      "alias": "decline",
+      "viewport": "1440x900",
+      "submit_to_result_ms": 262.4,
+      "first_observed_submit": false
+    },
+    {
+      "alias": "decline",
+      "viewport": "1440x900",
+      "submit_to_result_ms": 261.4,
+      "first_observed_submit": false
+    },
+    {
+      "alias": "approve_with_verification",
+      "viewport": "1440x900",
+      "submit_to_result_ms": 295.3,
+      "first_observed_submit": false
+    },
+    {
+      "alias": "approve_with_verification",
+      "viewport": "1440x900",
+      "submit_to_result_ms": 279.1,
+      "first_observed_submit": false
+    },
+    {
+      "alias": "approve_with_verification",
+      "viewport": "1440x900",
+      "submit_to_result_ms": 279.5,
+      "first_observed_submit": false
+    },
+    {
+      "alias": "approve_with_verification",
+      "viewport": "1440x900",
+      "submit_to_result_ms": 280,
+      "first_observed_submit": false
+    },
+    {
+      "alias": "approve_with_verification",
+      "viewport": "1440x900",
+      "submit_to_result_ms": 311,
+      "first_observed_submit": false
+    },
+    {
+      "alias": "approve",
+      "viewport": "390x844",
+      "submit_to_result_ms": 279.3,
+      "first_observed_submit": false
+    },
+    {
+      "alias": "approve",
+      "viewport": "390x844",
+      "submit_to_result_ms": 294.4,
+      "first_observed_submit": false
+    },
+    {
+      "alias": "approve",
+      "viewport": "390x844",
+      "submit_to_result_ms": 294.3,
+      "first_observed_submit": false
+    },
+    {
+      "alias": "approve",
+      "viewport": "390x844",
+      "submit_to_result_ms": 278.9,
+      "first_observed_submit": false
+    },
+    {
+      "alias": "approve",
+      "viewport": "390x844",
+      "submit_to_result_ms": 294.4,
+      "first_observed_submit": false
+    },
+    {
+      "alias": "decline",
+      "viewport": "390x844",
+      "submit_to_result_ms": 295.8,
+      "first_observed_submit": false
+    },
+    {
+      "alias": "decline",
+      "viewport": "390x844",
+      "submit_to_result_ms": 311.3,
+      "first_observed_submit": false
+    },
+    {
+      "alias": "decline",
+      "viewport": "390x844",
+      "submit_to_result_ms": 279.4,
+      "first_observed_submit": false
+    },
+    {
+      "alias": "decline",
+      "viewport": "390x844",
+      "submit_to_result_ms": 262.5,
+      "first_observed_submit": false
+    },
+    {
+      "alias": "decline",
+      "viewport": "390x844",
+      "submit_to_result_ms": 294.7,
+      "first_observed_submit": false
+    },
+    {
+      "alias": "approve_with_verification",
+      "viewport": "390x844",
+      "submit_to_result_ms": 279,
+      "first_observed_submit": false
+    },
+    {
+      "alias": "approve_with_verification",
+      "viewport": "390x844",
+      "submit_to_result_ms": 296.6,
+      "first_observed_submit": false
+    },
+    {
+      "alias": "approve_with_verification",
+      "viewport": "390x844",
+      "submit_to_result_ms": 279.8,
+      "first_observed_submit": false
+    },
+    {
+      "alias": "approve_with_verification",
+      "viewport": "390x844",
+      "submit_to_result_ms": 280,
+      "first_observed_submit": false
+    },
+    {
+      "alias": "approve_with_verification",
+      "viewport": "390x844",
+      "submit_to_result_ms": 279.4,
+      "first_observed_submit": false
+    }
+  ],
+  "admin": "wrong password denied, correct password displays masked audit",
+  "human_participants": 0,
+  "submit_to_visible_result": {
+    "count": 30,
+    "min_ms": 261.4,
+    "median_ms": 279.45,
+    "max_ms": 1743.2,
+    "target_ms": 2000,
+    "within_target": 30
+  },
+  "clean_extraction_smoke": {
+    "scope": "Two automated Chrome runs with the clean Python environment, while the full extraction suite was running.",
+    "runs": [
+      {
+        "alias": "approve",
+        "viewport": "1440x900",
+        "submit_to_result_ms": 2329.7,
+        "first_observed_submit": true
+      },
+      {
+        "alias": "approve_with_verification",
+        "viewport": "390x844",
+        "submit_to_result_ms": 328.2,
+        "first_observed_submit": false
+      }
+    ],
+    "admin": "wrong password denied, correct password displays masked audit",
+    "human_participants": 0
+  }
+}

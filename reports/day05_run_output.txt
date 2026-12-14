@@ -1,0 +1,64 @@
+Day 5 run 2026-10-28 | train part 86,727 rows, 4,558 declined | 22 features from 5 questions | steps ['compare', 'final', 'imbalance', 'tune']
+Model comparison (5-fold CV):
+  Dummy (prior)                            ROC 0.5000 ± 0.0000 | PR 0.0526 ± 0.0000 | Brier 0.0498 | rec@0.5 0.000 | fit 3.2s | latency 70.0±15.0 ms (p95 91.9; model-only p95 0.03)
+  Logistic Regression (balanced)           ROC 0.7749 ± 0.0118 | PR 0.1622 ± 0.0135 | Brier 0.1939 | rec@0.5 0.741 | fit 10.0s | latency 76.7±15.7 ms (p95 98.9; model-only p95 0.33)
+  Random Forest (balanced_subsample)       ROC 0.7621 ± 0.0067 | PR 0.1582 ± 0.0113 | Brier 0.1200 | rec@0.5 0.456 | fit 14.4s | latency 149.4±24.0 ms (p95 188.0; model-only p95 89.07)
+  LightGBM (class weights)                 ROC 0.7594 ± 0.0090 | PR 0.1544 ± 0.0108 | Brier 0.1280 | rec@0.5 0.508 | fit 5.6s | latency 137.3±15.0 ms (p95 161.0; model-only p95 13.38)
+  CatBoost (Balanced)                      ROC 0.7688 ± 0.0099 | PR 0.1674 ± 0.0128 | Brier 0.1638 | rec@0.5 0.647 | fit 55.2s | latency 80.0±16.7 ms (p95 103.1; model-only p95 3.79)
+  LightGBM, all 9 questions (reference)    ROC 0.7636 ± 0.0097 | PR 0.1564 ± 0.0117 | Brier 0.1216 | rec@0.5 0.494 | fit 5.7s | latency 141.1±15.0 ms (p95 164.3; model-only p95 14.29)
+  -> model: best PR-AUC is 'catboost' (0.1674 ± 0.0128); within 1 SD and simplest: 'logreg'
+Imbalance comparison (LightGBM):
+  none                           ROC 0.7681 ± 0.0112 | PR 0.1539 ± 0.0117 | Brier 0.0480 | rec@0.5 0.012 prec@0.5 0.266 | fit 5.4s
+  class weights (neg/pos)        ROC 0.7594 ± 0.0090 | PR 0.1544 ± 0.0108 | Brier 0.1280 | rec@0.5 0.508 prec@0.5 0.138 | fit 5.4s
+  SMOTE-NC 0.25, inside folds    ROC 0.7586 ± 0.0101 | PR 0.1458 ± 0.0103 | Brier 0.0493 | rec@0.5 0.025 prec@0.5 0.267 | fit 10.0s
+  -> imbalance: best PR-AUC is 'weights' (0.1544 ± 0.0108); within 1 SD and simplest: 'none'
+  note: 'logreg' won the comparison but tuning is implemented for LightGBM; see report
+Optuna: 60 trials, objective = CV PR-AUC, imbalance = none
+  trial   1: best PR-AUC 0.1701 | 7s
+  trial  10: best PR-AUC 0.1727 | 73s
+  trial  20: best PR-AUC 0.1727 | 170s
+  trial  30: best PR-AUC 0.1729 | 280s
+  trial  40: best PR-AUC 0.1731 | 371s
+  trial  50: best PR-AUC 0.1733 | 471s
+  trial  60: best PR-AUC 0.1738 | 565s
+  best trial #54: PR-AUC 0.1738, ROC-AUC 0.7822, iters [193, 88, 173, 152, 210]
+Tuned LightGBM CV: ROC 0.7833 ± 0.0109 | PR 0.1732 ± 0.0146 | Brier 0.0465 | train ROC 0.8693 -> gap 0.0860 | latency 135.9±14.7 ms (p95 160.1; model-only p95 12.51)
+Saved models\model.joblib and models\metadata.json (n_train 86,727)
+Wrote reports/model_comparison.md
+
+Day 5 run 2026-10-28 | train part 86,727 rows, 4,558 declined | 22 features from 5 questions | steps ['final', 'select']
+  -> model: best PR-AUC is 'catboost' (0.1674 ± 0.0128); within 1 SD and simplest: 'logreg'
+  -> imbalance: best PR-AUC is 'weights' (0.1544 ± 0.0108); within 1 SD and simplest: 'none'
+  note: 'logreg' won the comparison but tuning is implemented for LightGBM; see report
+Final selection (paired fold comparison, PR-AUC):
+  LightGBM tuned               ROC 0.7833 ± 0.0109 | PR 0.1732 ± 0.0146 | Brier 0.0465
+  CatBoost, no weights         ROC 0.7762 ± 0.0075 | PR 0.1656 ± 0.0117 | Brier 0.0469
+  LogReg C=0.03 (none)         ROC 0.7704 ± 0.0071 | PR 0.1613 ± 0.0092 | Brier 0.0470
+  LogReg C=0.03 (weights)      ROC 0.7781 ± 0.0091 | PR 0.1661 ± 0.0109 | Brier 0.1968
+  LogReg C=0.3 (none)          ROC 0.7800 ± 0.0104 | PR 0.1696 ± 0.0131 | Brier 0.0466
+  LogReg C=0.3 (weights)       ROC 0.7767 ± 0.0113 | PR 0.1643 ± 0.0133 | Brier 0.1937
+  LogReg C=1.0 (none)          ROC 0.7799 ± 0.0113 | PR 0.1686 ± 0.0135 | Brier 0.0466
+  LogReg C=1.0 (weights)       ROC 0.7749 ± 0.0118 | PR 0.1622 ± 0.0135 | Brier 0.1939
+  LogReg C=3.0 (none)          ROC 0.7789 ± 0.0118 | PR 0.1678 ± 0.0138 | Brier 0.0467
+  LogReg C=3.0 (weights)       ROC 0.7740 ± 0.0120 | PR 0.1619 ± 0.0136 | Brier 0.1942
+  -> best PR-AUC: LightGBM tuned (0.1732); as good (paired, within 1 SE): ['LightGBM tuned']; simplest: LightGBM tuned
+Final model (LightGBM tuned) CV: ROC 0.7833 ± 0.0109 | PR 0.1732 ± 0.0146 | Brier 0.0465 | train ROC 0.8693 -> gap 0.0860 | latency 137.0±16.4 ms (p95 164.3; model-only p95 12.34)
+Saved models\model.joblib and models\metadata.json (n_train 86,727)
+Wrote reports/model_comparison.md
+
+Day 5 run 2026-10-29 | train part 86,727 rows, 4,558 declined | 22 features from 5 questions | steps ['final']
+  -> model: best PR-AUC is 'catboost' (0.1674 ± 0.0128); within 1 SD and simplest: 'logreg'
+  -> imbalance: best PR-AUC is 'weights' (0.1544 ± 0.0108); within 1 SD and simplest: 'none'
+  note: 'logreg' won the comparison but tuning is implemented for LightGBM; see report
+Final model (LightGBM tuned) CV: ROC 0.7833 ± 0.0109 | PR 0.1732 ± 0.0146 | Brier 0.0465 | train ROC 0.8693 -> gap 0.0860 | latency 110.1±15.0 ms (p95 134.2; model-only p95 9.18)
+Saved models\model.joblib and models\metadata.json (n_train 86,727)
+Wrote reports/model_comparison.md
+
+Day 5 run 2026-11-03 | train part 86,727 rows, 4,558 declined | 22 features from 5 questions | steps ['final']
+  -> model: best PR-AUC is 'catboost' (0.1674 ± 0.0128); within 1 SD and simplest: 'logreg'
+  -> imbalance: best PR-AUC is 'weights' (0.1544 ± 0.0108); within 1 SD and simplest: 'none'
+  note: 'logreg' won the comparison but tuning is implemented for LightGBM; see report
+Final model (LightGBM tuned) CV: ROC 0.7833 ± 0.0109 | PR 0.1732 ± 0.0146 | Brier 0.0465 | train ROC 0.8693 -> gap 0.0860 | latency 135.5±16.1 ms (p95 159.8; model-only p95 11.96)
+Saved models\model.joblib and models\metadata.json (n_train 86,727)
+Wrote reports/model_comparison.md
+

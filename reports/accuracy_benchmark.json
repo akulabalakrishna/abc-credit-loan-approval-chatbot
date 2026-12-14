@@ -1,0 +1,289 @@
+{
+ "n": 21682,
+ "declined": 1140,
+ "prevalence": 0.052578175445069646,
+ "threshold": 0.07,
+ "roc_auc": 0.7836338515698262,
+ "pr_auc": 0.18428758402149253,
+ "pr_lift": 3.505020523468422,
+ "c_fp": 2161.0,
+ "c_fn_5": 10804.0,
+ "c_fn_13": 28093.0,
+ "baselines": [
+  {
+   "method": "Approve everyone",
+   "cut_off": "-",
+   "accuracy": 0.9474218245549304,
+   "balanced_accuracy": 0.5,
+   "precision": 0.0,
+   "recall": 0.0,
+   "f1": 0.0,
+   "mcc": 0.0,
+   "approval_rate": 1.0,
+   "tp": 0,
+   "fp": 0,
+   "fn": 1140,
+   "tn": 20542,
+   "roc_auc": null,
+   "pr_auc": null,
+   "auc_source": "undefined (no score)"
+  },
+  {
+   "method": "Dummy prior (constant p = 0.0526)",
+   "cut_off": "t = 0.07",
+   "accuracy": 0.9474218245549304,
+   "balanced_accuracy": 0.5,
+   "precision": 0.0,
+   "recall": 0.0,
+   "f1": 0.0,
+   "mcc": 0.0,
+   "approval_rate": 1.0,
+   "tp": 0.0,
+   "fp": 0.0,
+   "fn": 1140.0,
+   "tn": 20542.0,
+   "roc_auc": 0.5,
+   "pr_auc": 0.052578175445069646,
+   "auc_source": "pseudo-test"
+  },
+  {
+   "method": "Logistic regression, same 5 questions (saved counts)",
+   "cut_off": "same decline rate",
+   "accuracy": 0.7703625126833318,
+   "balanced_accuracy": 0.6965365780335369,
+   "precision": 0.13361328497804925,
+   "recall": 0.6140350877192983,
+   "f1": 0.21947013638501334,
+   "mcc": 0.20494269660261086,
+   "approval_rate": 0.7583709989853334,
+   "tp": 700.0,
+   "fp": 4539.0,
+   "fn": 440.0,
+   "tn": 16003.0,
+   "roc_auc": 0.7799165598865618,
+   "pr_auc": 0.1686427046229675,
+   "auc_source": "5-fold CV (no saved row scores)"
+  },
+  {
+   "method": "**LightGBM (ours), t = 0.07**",
+   "cut_off": "t = 0.07",
+   "accuracy": 0.7700857854441472,
+   "balanced_accuracy": 0.6951477674324064,
+   "precision": 0.1330406566138576,
+   "recall": 0.6114035087719298,
+   "f1": 0.21852955008622044,
+   "mcc": 0.2034944848116363,
+   "approval_rate": 0.7583709989853334,
+   "tp": 697.0,
+   "fp": 4542.0,
+   "fn": 443.0,
+   "tn": 16000.0,
+   "roc_auc": 0.7836338515698262,
+   "pr_auc": 0.18428758402149253,
+   "auc_source": "pseudo-test"
+  }
+ ],
+ "sweep": [
+  {
+   "accuracy": 0.7700857854441472,
+   "balanced_accuracy": 0.6951477674324064,
+   "precision": 0.1330406566138576,
+   "recall": 0.6114035087719298,
+   "f1": 0.21852955008622044,
+   "mcc": 0.2034944848116363,
+   "approval_rate": 0.7583709989853334,
+   "tp": 697.0,
+   "fp": 4542.0,
+   "fn": 443.0,
+   "tn": 16000.0,
+   "threshold": 0.07,
+   "cost5": 673.4357531593026,
+   "cost13": 1026.6793192509915
+  },
+  {
+   "accuracy": 0.847154321557052,
+   "balanced_accuracy": 0.6691253008385045,
+   "precision": 0.16512630930375846,
+   "recall": 0.47017543859649125,
+   "f1": 0.24441404468764247,
+   "mcc": 0.21159468688775926,
+   "approval_rate": 0.8502905636011439,
+   "tp": 536.0,
+   "fp": 2710.0,
+   "fn": 604.0,
+   "tn": 17832.0,
+   "threshold": 0.1,
+   "cost5": 571.0693662946222,
+   "cost13": 1052.692648279679
+  },
+  {
+   "accuracy": 0.9051286781662208,
+   "balanced_accuracy": 0.6156271618096941,
+   "precision": 0.21036007580543273,
+   "recall": 0.29210526315789476,
+   "f1": 0.24458318031582815,
+   "mcc": 0.1983973956070476,
+   "approval_rate": 0.9269901300618024,
+   "tp": 333.0,
+   "fp": 1250.0,
+   "fn": 807.0,
+   "tn": 19292.0,
+   "threshold": 0.15,
+   "cost5": 526.707776035421,
+   "cost13": 1170.2011345816807
+  },
+  {
+   "accuracy": 0.9233926759524029,
+   "balanced_accuracy": 0.5917112052841674,
+   "precision": 0.24585365853658536,
+   "recall": 0.22105263157894736,
+   "f1": 0.23279445727482675,
+   "mcc": 0.19289928921232674,
+   "approval_rate": 0.952725763305968,
+   "tp": 252.0,
+   "fp": 773.0,
+   "fn": 888.0,
+   "tn": 19769.0,
+   "threshold": 0.18,
+   "cost5": 519.5279494511576,
+   "cost13": 1227.6098607139563
+  },
+  {
+   "accuracy": 0.9409187344340928,
+   "balanced_accuracy": 0.5450359725133104,
+   "precision": 0.312,
+   "recall": 0.10263157894736842,
+   "f1": 0.15445544554455448,
+   "mcc": 0.15420077000172067,
+   "approval_rate": 0.9827045475509639,
+   "tp": 117.0,
+   "fp": 258.0,
+   "fn": 1023.0,
+   "tn": 20284.0,
+   "threshold": 0.25,
+   "cost5": 535.4685914583525,
+   "cost13": 1351.1980905820496
+  },
+  {
+   "accuracy": 0.9474218245549304,
+   "balanced_accuracy": 0.5,
+   "precision": 0.0,
+   "recall": 0.0,
+   "f1": 0.0,
+   "mcc": 0.0,
+   "approval_rate": 1.0,
+   "tp": 0.0,
+   "fp": 0.0,
+   "fn": 1140.0,
+   "tn": 20542.0,
+   "threshold": 0.5,
+   "cost5": 568.0546075085324,
+   "cost13": 1477.0786827783415
+  }
+ ],
+ "first_t_beating_approve_all": {
+  "threshold": 0.385,
+  "accuracy": 0.9474679457614611,
+  "balanced_accuracy": 0.5058239259915928,
+  "precision": 0.5185185185185185,
+  "recall": 0.012280701754385965,
+  "f1": 0.02399314481576692,
+  "mcc": 0.07371547275902492,
+  "approval_rate": 0.9987547274236694,
+  "tp": 14.0,
+  "fp": 13.0,
+  "fn": 1126.0,
+  "tn": 20529.0
+ },
+ "max_accuracy": {
+  "threshold": 0.385,
+  "accuracy": 0.9474679457614611,
+  "balanced_accuracy": 0.5058239259915928,
+  "precision": 0.5185185185185185,
+  "recall": 0.012280701754385965,
+  "f1": 0.02399314481576692,
+  "mcc": 0.07371547275902492,
+  "approval_rate": 0.9987547274236694,
+  "tp": 14.0,
+  "fp": 13.0,
+  "fn": 1126.0,
+  "tn": 20529.0
+ },
+ "bands": {
+  "approve_below": 0.07,
+  "decline_at_or_above": 0.1031,
+  "approve": {
+   "n": 16443,
+   "declined": 443
+  },
+  "review": {
+   "n": 2151,
+   "declined": 171
+  },
+  "decline": {
+   "n": 3088,
+   "declined": 526
+  }
+ },
+ "compliance": [
+  {
+   "benchmark": "Approve everyone",
+   "acc": "94.74% vs 77.01%",
+   "prec": "undefined (no declines) vs 13.3%",
+   "rec": "0.0% vs 61.1%",
+   "verdict": "Precision and recall yes; accuracy no (unreachable, section 5)",
+   "above": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "benchmark": "Random declines, same rate (mean of 100)",
+   "acc": "73.12% vs 77.01%",
+   "prec": "5.3% vs 13.3%",
+   "rec": "24.2% vs 61.1%",
+   "verdict": "**Yes**",
+   "above": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "benchmark": "LTV-only rule, same rate",
+   "acc": "76.22% vs 77.01%",
+   "prec": "11.7% vs 13.3%",
+   "rec": "53.7% vs 61.1%",
+   "verdict": "**Yes**",
+   "above": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "benchmark": "Logistic regression, same 5 questions, same rate",
+   "acc": "77.04% vs 77.01%",
+   "prec": "13.4% vs 13.3%",
+   "rec": "61.4% vs 61.1%",
+   "verdict": "Tie (within 0.3 points on each)",
+   "above": [
+    false,
+    false,
+    false
+   ]
+  }
+ ],
+ "reachability": {
+  "test_max_p": 0.472046,
+  "test_n_ge_05": 0,
+  "oof_max_p": 0.514605079798039,
+  "oof_n_ge_05": 1,
+  "oof_n": 86727,
+  "test_top1": 0.35944700460829493,
+  "oof_top1": 0.3102652825836217,
+  "oof_beating": 0,
+  "oof_approve_all": 0.947444279174882
+ }
+}

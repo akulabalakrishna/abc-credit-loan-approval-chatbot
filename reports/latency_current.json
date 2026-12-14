@@ -1,0 +1,33 @@
+{
+  "sample_size": 100,
+  "warmup": 10,
+  "seed": 42,
+  "model_sha256": "948bc1b7438f43f8d750775ef6d29948d8d5c12dcceafd21fec7b3af59fcc39c",
+  "dataset_sha256": "5b0d329d9ebaaa81ab0e030f7d97093cc4d27be8eadbefba5f7436985446fd6b",
+  "date": "2026-11-17",
+  "bundle_load_seconds": 1.12453479999931,
+  "stats": {
+    "model-only (LightGBM on a transformed row)": {
+      "p50": 3.9914999997563427,
+      "p95": 5.6425100003707485,
+      "p99": 5.743823000048002,
+      "mean": 4.433020999913424,
+      "max": 7.003400000030524
+    },
+    "pipeline (clean + features + model)": {
+      "p50": 120.40969999998197,
+      "p95": 146.6112249994694,
+      "p99": 156.76952400043774,
+      "mean": 116.29388100005599,
+      "max": 158.6034000001746
+    },
+    "end-to-end decide (policy + model + SHAP + bands)": {
+      "p50": 134.5892499994079,
+      "p95": 175.59826000010617,
+      "p99": 183.42672799998587,
+      "mean": 140.53848299999117,
+      "max": 196.41830000000482
+    }
+  },
+  "scope": "warm single-row server scoring; actual income and employment; no browser/network"
+}

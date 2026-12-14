@@ -1,0 +1,1101 @@
+{
+  "recorded_at": "2026-11-20T12:14:52.352Z",
+  "browser": "Chrome 157.0.8103.79",
+  "method": "Same supplied cases, viewports, stopwatch and launch order as browser_timing_profile.json before. Changed only STREAMLIT_SERVER_FILE_WATCHER_TYPE=none. Both comparison conditions used the existing verified archive and isolated SQLite audit logs.",
+  "baseline": "browser_timing_profile.json before",
+  "watcher_disabled": {
+    "verified_at": "2026-11-20T12:09:20.922715+00:00",
+    "platform": "Windows-10-10.0.22631-SP0",
+    "python": "3.11.9",
+    "omp_num_threads": 1,
+    "workspace_scorer_sha256": "49f58cdc2affc4385f060a0eb82150f383fff7a0a9587b706b823b5dbdbebf63",
+    "normal_workspace": [
+      {
+        "browser": "Chrome 157.0.8103.79",
+        "runs": [
+          {
+            "case": "approve",
+            "viewport": "1440x900",
+            "submit_to_result_ms": 292,
+            "suite_active_around_measurement": null,
+            "predict_proba_ms": 10.213000000021566,
+            "shap_ms": 14.12849999996979,
+            "score_row_ms": 116.7908999999554,
+            "scoring_ms": 132.67980000000534,
+            "decision": "approve",
+            "probability": 0.018585035584063922,
+            "verification_required": false,
+            "audit_end_session_ms": 18.829400000072383,
+            "submission_number": 1
+          },
+          {
+            "case": "decline",
+            "viewport": "1440x900",
+            "submit_to_result_ms": 279.5,
+            "suite_active_around_measurement": null,
+            "predict_proba_ms": 5.884499999979198,
+            "shap_ms": 11.844399999972666,
+            "score_row_ms": 103.74589999992168,
+            "scoring_ms": 111.53799999999592,
+            "decision": "decline",
+            "probability": 0.1765415139480126,
+            "verification_required": false,
+            "audit_end_session_ms": 20.983699999987948,
+            "submission_number": 2
+          },
+          {
+            "case": "approve_with_verification",
+            "viewport": "1440x900",
+            "submit_to_result_ms": 278.1,
+            "suite_active_around_measurement": null,
+            "predict_proba_ms": 8.092700000020159,
+            "shap_ms": 10.257400000000416,
+            "score_row_ms": 112.37119999998413,
+            "scoring_ms": 120.59770000007575,
+            "decision": "approve",
+            "probability": 0.04449198060965277,
+            "verification_required": true,
+            "audit_end_session_ms": 15.92059999995854,
+            "submission_number": 3
+          },
+          {
+            "case": "approve",
+            "viewport": "390x844",
+            "submit_to_result_ms": 278.1,
+            "suite_active_around_measurement": null,
+            "predict_proba_ms": 7.87830000001577,
+            "shap_ms": 9.84209999990071,
+            "score_row_ms": 106.31960000000618,
+            "scoring_ms": 115.22239999999329,
+            "decision": "approve",
+            "probability": 0.018585035584063922,
+            "verification_required": false,
+            "audit_end_session_ms": 19.109800000023824,
+            "submission_number": 4
+          },
+          {
+            "case": "decline",
+            "viewport": "390x844",
+            "submit_to_result_ms": 293.6,
+            "suite_active_around_measurement": null,
+            "predict_proba_ms": 7.134800000017094,
+            "shap_ms": 9.544099999970967,
+            "score_row_ms": 112.31820000000425,
+            "scoring_ms": 121.77100000008068,
+            "decision": "decline",
+            "probability": 0.1765415139480126,
+            "verification_required": false,
+            "audit_end_session_ms": 17.345999999974993,
+            "submission_number": 5
+          },
+          {
+            "case": "approve_with_verification",
+            "viewport": "390x844",
+            "submit_to_result_ms": 279.6,
+            "suite_active_around_measurement": null,
+            "predict_proba_ms": 6.6213999999718,
+            "shap_ms": 12.304200000016863,
+            "score_row_ms": 103.06889999992563,
+            "scoring_ms": 110.86569999997664,
+            "decision": "approve",
+            "probability": 0.04449198060965277,
+            "verification_required": true,
+            "audit_end_session_ms": 19.027899999969122,
+            "submission_number": 6
+          }
+        ]
+      },
+      {
+        "browser": "Chrome 157.0.8103.79",
+        "runs": [
+          {
+            "case": "decline",
+            "viewport": "390x844",
+            "submit_to_result_ms": 375.3,
+            "suite_active_around_measurement": null,
+            "predict_proba_ms": 11.15289999995639,
+            "shap_ms": 9.934299999940777,
+            "score_row_ms": 176.1021999999457,
+            "scoring_ms": 193.4351999999535,
+            "decision": "decline",
+            "probability": 0.1765415139480126,
+            "verification_required": false,
+            "audit_end_session_ms": 18.184000000019296,
+            "submission_number": 1
+          },
+          {
+            "case": "approve_with_verification",
+            "viewport": "390x844",
+            "submit_to_result_ms": 294.6,
+            "suite_active_around_measurement": null,
+            "predict_proba_ms": 9.042899999940346,
+            "shap_ms": 12.480099999947925,
+            "score_row_ms": 120.40450000006331,
+            "scoring_ms": 129.30840000001353,
+            "decision": "approve",
+            "probability": 0.04449198060965277,
+            "verification_required": true,
+            "audit_end_session_ms": 17.050700000027064,
+            "submission_number": 2
+          },
+          {
+            "case": "approve",
+            "viewport": "1440x900",
+            "submit_to_result_ms": 262.5,
+            "suite_active_around_measurement": null,
+            "predict_proba_ms": 6.2616000000161876,
+            "shap_ms": 11.768500000016502,
+            "score_row_ms": 94.75150000002941,
+            "scoring_ms": 100.92169999995804,
+            "decision": "approve",
+            "probability": 0.018585035584063922,
+            "verification_required": false,
+            "audit_end_session_ms": 21.41899999992347,
+            "submission_number": 3
+          },
+          {
+            "case": "decline",
+            "viewport": "1440x900",
+            "submit_to_result_ms": 179,
+            "suite_active_around_measurement": null,
+            "predict_proba_ms": 4.940600000054474,
+            "shap_ms": 11.322800000016287,
+            "score_row_ms": 85.71839999990516,
+            "scoring_ms": 91.5173999999297,
+            "decision": "decline",
+            "probability": 0.1765415139480126,
+            "verification_required": false,
+            "audit_end_session_ms": 19.209300000056828,
+            "submission_number": 4
+          },
+          {
+            "case": "approve_with_verification",
+            "viewport": "1440x900",
+            "submit_to_result_ms": 277.5,
+            "suite_active_around_measurement": null,
+            "predict_proba_ms": 6.607099999996535,
+            "shap_ms": 7.889300000101684,
+            "score_row_ms": 109.31630000004589,
+            "scoring_ms": 117.65299999990475,
+            "decision": "approve",
+            "probability": 0.04449198060965277,
+            "verification_required": true,
+            "audit_end_session_ms": 15.583400000082293,
+            "submission_number": 5
+          },
+          {
+            "case": "approve",
+            "viewport": "390x844",
+            "submit_to_result_ms": 278.6,
+            "suite_active_around_measurement": null,
+            "predict_proba_ms": 8.776199999942946,
+            "shap_ms": 15.415100000041093,
+            "score_row_ms": 105.91810000005353,
+            "scoring_ms": 117.33870000000479,
+            "decision": "approve",
+            "probability": 0.018585035584063922,
+            "verification_required": false,
+            "audit_end_session_ms": 16.66360000001532,
+            "submission_number": 6
+          }
+        ]
+      },
+      {
+        "browser": "Chrome 157.0.8103.79",
+        "runs": [
+          {
+            "case": "approve_with_verification",
+            "viewport": "1440x900",
+            "submit_to_result_ms": 295.8,
+            "suite_active_around_measurement": null,
+            "predict_proba_ms": 10.389400000008209,
+            "shap_ms": 10.918800000013107,
+            "score_row_ms": 116.14499999996042,
+            "scoring_ms": 132.48160000000553,
+            "decision": "approve",
+            "probability": 0.04449198060965277,
+            "verification_required": true,
+            "audit_end_session_ms": 18.26389999996536,
+            "submission_number": 1
+          },
+          {
+            "case": "approve",
+            "viewport": "390x844",
+            "submit_to_result_ms": 213.5,
+            "suite_active_around_measurement": null,
+            "predict_proba_ms": 9.98170000002574,
+            "shap_ms": 12.51609999997072,
+            "score_row_ms": 111.00250000004053,
+            "scoring_ms": 120.56880000000092,
+            "decision": "approve",
+            "probability": 0.018585035584063922,
+            "verification_required": false,
+            "audit_end_session_ms": 22.642600000040147,
+            "submission_number": 2
+          },
+          {
+            "case": "decline",
+            "viewport": "390x844",
+            "submit_to_result_ms": 328.9,
+            "suite_active_around_measurement": null,
+            "predict_proba_ms": 10.317299999996976,
+            "shap_ms": 14.91580000003978,
+            "score_row_ms": 145.51240000002963,
+            "scoring_ms": 155.85069999997359,
+            "decision": "decline",
+            "probability": 0.1765415139480126,
+            "verification_required": false,
+            "audit_end_session_ms": 17.047700000034638,
+            "submission_number": 3
+          },
+          {
+            "case": "approve_with_verification",
+            "viewport": "390x844",
+            "submit_to_result_ms": 278,
+            "suite_active_around_measurement": null,
+            "predict_proba_ms": 7.617600000003222,
+            "shap_ms": 11.110400000006848,
+            "score_row_ms": 107.12739999996757,
+            "scoring_ms": 115.58380000008128,
+            "decision": "approve",
+            "probability": 0.04449198060965277,
+            "verification_required": true,
+            "audit_end_session_ms": 18.305699999928038,
+            "submission_number": 4
+          },
+          {
+            "case": "approve",
+            "viewport": "1440x900",
+            "submit_to_result_ms": 294.7,
+            "suite_active_around_measurement": null,
+            "predict_proba_ms": 11.434799999960887,
+            "shap_ms": 15.31760000000304,
+            "score_row_ms": 121.81710000004387,
+            "scoring_ms": 134.64079999994283,
+            "decision": "approve",
+            "probability": 0.018585035584063922,
+            "verification_required": false,
+            "audit_end_session_ms": 21.18880000000445,
+            "submission_number": 5
+          },
+          {
+            "case": "decline",
+            "viewport": "1440x900",
+            "submit_to_result_ms": 263.3,
+            "suite_active_around_measurement": null,
+            "predict_proba_ms": 8.175700000037978,
+            "shap_ms": 9.797300000059295,
+            "score_row_ms": 111.2458999999717,
+            "scoring_ms": 119.2606000000751,
+            "decision": "decline",
+            "probability": 0.1765415139480126,
+            "verification_required": false,
+            "audit_end_session_ms": 16.133999999965454,
+            "submission_number": 6
+          }
+        ]
+      }
+    ],
+    "clean_extraction_with_pytest": [
+      {
+        "browser": "Chrome 157.0.8103.79",
+        "runs": [
+          {
+            "case": "approve",
+            "viewport": "1440x900",
+            "submit_to_result_ms": 411.6,
+            "suite_active_around_measurement": true,
+            "predict_proba_ms": 10.972200000082921,
+            "shap_ms": 13.90199999991637,
+            "score_row_ms": 141.62510000005568,
+            "scoring_ms": 157.1189000000004,
+            "decision": "approve",
+            "probability": 0.018585035584063922,
+            "verification_required": false,
+            "audit_end_session_ms": 108.51279999997132,
+            "submission_number": 1
+          },
+          {
+            "case": "decline",
+            "viewport": "1440x900",
+            "submit_to_result_ms": 311.4,
+            "suite_active_around_measurement": true,
+            "predict_proba_ms": 9.247700000059922,
+            "shap_ms": 11.885600000027807,
+            "score_row_ms": 130.26080000008733,
+            "scoring_ms": 140.32830000007834,
+            "decision": "decline",
+            "probability": 0.1765415139480126,
+            "verification_required": false,
+            "audit_end_session_ms": 18.426699999963603,
+            "submission_number": 2
+          },
+          {
+            "case": "approve_with_verification",
+            "viewport": "1440x900",
+            "submit_to_result_ms": 312.4,
+            "suite_active_around_measurement": true,
+            "predict_proba_ms": 8.879999999976462,
+            "shap_ms": 12.648699999999735,
+            "score_row_ms": 137.49139999993076,
+            "scoring_ms": 147.49959999994644,
+            "decision": "approve",
+            "probability": 0.04449198060965277,
+            "verification_required": true,
+            "audit_end_session_ms": 18.688900000029207,
+            "submission_number": 3
+          },
+          {
+            "case": "approve",
+            "viewport": "390x844",
+            "submit_to_result_ms": 311.8,
+            "suite_active_around_measurement": true,
+            "predict_proba_ms": 8.26879999999619,
+            "shap_ms": 11.309100000062244,
+            "score_row_ms": 123.20499999998447,
+            "scoring_ms": 132.0451999999932,
+            "decision": "approve",
+            "probability": 0.018585035584063922,
+            "verification_required": false,
+            "audit_end_session_ms": 30.597800000009556,
+            "submission_number": 4
+          },
+          {
+            "case": "decline",
+            "viewport": "390x844",
+            "submit_to_result_ms": 311.3,
+            "suite_active_around_measurement": true,
+            "predict_proba_ms": 7.482899999899928,
+            "shap_ms": 8.660100000042803,
+            "score_row_ms": 123.99760000005244,
+            "scoring_ms": 133.62099999994825,
+            "decision": "decline",
+            "probability": 0.1765415139480126,
+            "verification_required": false,
+            "audit_end_session_ms": 18.897300000048745,
+            "submission_number": 5
+          },
+          {
+            "case": "approve_with_verification",
+            "viewport": "390x844",
+            "submit_to_result_ms": 295.3,
+            "suite_active_around_measurement": true,
+            "predict_proba_ms": 8.926599999995233,
+            "shap_ms": 10.108199999990575,
+            "score_row_ms": 122.04619999999977,
+            "scoring_ms": 130.41880000002948,
+            "decision": "approve",
+            "probability": 0.04449198060965277,
+            "verification_required": true,
+            "audit_end_session_ms": 17.03059999999823,
+            "submission_number": 6
+          }
+        ],
+        "suite": "103 passed, 19 warnings in 49.44s"
+      },
+      {
+        "browser": "Chrome 157.0.8103.79",
+        "runs": [
+          {
+            "case": "decline",
+            "viewport": "390x844",
+            "submit_to_result_ms": 279,
+            "suite_active_around_measurement": true,
+            "predict_proba_ms": 8.996499999966545,
+            "shap_ms": 13.51199999999153,
+            "score_row_ms": 121.81680000003325,
+            "scoring_ms": 136.17329999999583,
+            "decision": "decline",
+            "probability": 0.1765415139480126,
+            "verification_required": false,
+            "audit_end_session_ms": 16.231500000003507,
+            "submission_number": 1
+          },
+          {
+            "case": "approve_with_verification",
+            "viewport": "390x844",
+            "submit_to_result_ms": 278.8,
+            "suite_active_around_measurement": true,
+            "predict_proba_ms": 9.30489999996098,
+            "shap_ms": 11.67520000001332,
+            "score_row_ms": 111.74030000006496,
+            "scoring_ms": 120.58079999997062,
+            "decision": "approve",
+            "probability": 0.04449198060965277,
+            "verification_required": true,
+            "audit_end_session_ms": 17.41739999999936,
+            "submission_number": 2
+          },
+          {
+            "case": "approve",
+            "viewport": "1440x900",
+            "submit_to_result_ms": 278.7,
+            "suite_active_around_measurement": true,
+            "predict_proba_ms": 7.121699999970588,
+            "shap_ms": 11.432200000058401,
+            "score_row_ms": 118.57220000001689,
+            "scoring_ms": 127.27159999997184,
+            "decision": "approve",
+            "probability": 0.018585035584063922,
+            "verification_required": false,
+            "audit_end_session_ms": 16.23779999999897,
+            "submission_number": 3
+          },
+          {
+            "case": "decline",
+            "viewport": "1440x900",
+            "submit_to_result_ms": 311.7,
+            "suite_active_around_measurement": true,
+            "predict_proba_ms": 9.507600000006278,
+            "shap_ms": 11.540199999899414,
+            "score_row_ms": 141.28579999999147,
+            "scoring_ms": 153.75640000002022,
+            "decision": "decline",
+            "probability": 0.1765415139480126,
+            "verification_required": false,
+            "audit_end_session_ms": 16.973399999983485,
+            "submission_number": 4
+          },
+          {
+            "case": "approve_with_verification",
+            "viewport": "1440x900",
+            "submit_to_result_ms": 262.7,
+            "suite_active_around_measurement": true,
+            "predict_proba_ms": 8.522499999912725,
+            "shap_ms": 10.647299999959614,
+            "score_row_ms": 104.49389999996583,
+            "scoring_ms": 113.48160000000007,
+            "decision": "approve",
+            "probability": 0.04449198060965277,
+            "verification_required": true,
+            "audit_end_session_ms": 17.434100000059516,
+            "submission_number": 5
+          },
+          {
+            "case": "approve",
+            "viewport": "390x844",
+            "submit_to_result_ms": 279.4,
+            "suite_active_around_measurement": true,
+            "predict_proba_ms": 9.756499999980406,
+            "shap_ms": 11.169399999971574,
+            "score_row_ms": 110.87099999997463,
+            "scoring_ms": 119.12740000002486,
+            "decision": "approve",
+            "probability": 0.018585035584063922,
+            "verification_required": false,
+            "audit_end_session_ms": 16.064600000049722,
+            "submission_number": 6
+          }
+        ],
+        "suite": "103 passed, 19 warnings in 47.01s"
+      },
+      {
+        "browser": "Chrome 157.0.8103.79",
+        "runs": [
+          {
+            "case": "approve_with_verification",
+            "viewport": "1440x900",
+            "submit_to_result_ms": 327.7,
+            "suite_active_around_measurement": true,
+            "predict_proba_ms": 14.436499999987973,
+            "shap_ms": 11.34819999992942,
+            "score_row_ms": 154.87419999999474,
+            "scoring_ms": 169.0743999999995,
+            "decision": "approve",
+            "probability": 0.04449198060965277,
+            "verification_required": true,
+            "audit_end_session_ms": 17.95440000000781,
+            "submission_number": 1
+          },
+          {
+            "case": "approve",
+            "viewport": "390x844",
+            "submit_to_result_ms": 310.1,
+            "suite_active_around_measurement": true,
+            "predict_proba_ms": 9.961099999941325,
+            "shap_ms": 11.69640000000527,
+            "score_row_ms": 132.49949999999444,
+            "scoring_ms": 143.1962999999996,
+            "decision": "approve",
+            "probability": 0.018585035584063922,
+            "verification_required": false,
+            "audit_end_session_ms": 17.542199999979857,
+            "submission_number": 2
+          },
+          {
+            "case": "decline",
+            "viewport": "390x844",
+            "submit_to_result_ms": 312.4,
+            "suite_active_around_measurement": true,
+            "predict_proba_ms": 8.726700000011078,
+            "shap_ms": 13.163999999960652,
+            "score_row_ms": 124.75229999995463,
+            "scoring_ms": 136.3595999999916,
+            "decision": "decline",
+            "probability": 0.1765415139480126,
+            "verification_required": false,
+            "audit_end_session_ms": 17.44240000004993,
+            "submission_number": 3
+          },
+          {
+            "case": "approve_with_verification",
+            "viewport": "390x844",
+            "submit_to_result_ms": 296.1,
+            "suite_active_around_measurement": true,
+            "predict_proba_ms": 8.67300000004434,
+            "shap_ms": 12.29129999990164,
+            "score_row_ms": 120.36929999999302,
+            "scoring_ms": 128.34540000005745,
+            "decision": "approve",
+            "probability": 0.04449198060965277,
+            "verification_required": true,
+            "audit_end_session_ms": 23.008499999946253,
+            "submission_number": 4
+          },
+          {
+            "case": "approve",
+            "viewport": "1440x900",
+            "submit_to_result_ms": 279,
+            "suite_active_around_measurement": true,
+            "predict_proba_ms": 7.031699999970442,
+            "shap_ms": 6.997499999897627,
+            "score_row_ms": 106.61130000005414,
+            "scoring_ms": 114.54549999996289,
+            "decision": "approve",
+            "probability": 0.018585035584063922,
+            "verification_required": false,
+            "audit_end_session_ms": 17.12750000001506,
+            "submission_number": 5
+          },
+          {
+            "case": "decline",
+            "viewport": "1440x900",
+            "submit_to_result_ms": 311,
+            "suite_active_around_measurement": true,
+            "predict_proba_ms": 8.920799999941664,
+            "shap_ms": 9.664000000043416,
+            "score_row_ms": 136.02939999998398,
+            "scoring_ms": 145.0216000000637,
+            "decision": "decline",
+            "probability": 0.1765415139480126,
+            "verification_required": false,
+            "audit_end_session_ms": 19.761399999993046,
+            "submission_number": 6
+          }
+        ],
+        "suite": "103 passed, 19 warnings in 48.58s"
+      }
+    ],
+    "archive_sha256": "d76d7b7135d0bbe0907ba68934c32819f55db096e97c5bf5ee2d2b37a016b035",
+    "extracted_scorer_sha256": "49f58cdc2affc4385f060a0eb82150f383fff7a0a9587b706b823b5dbdbebf63",
+    "summaries": {
+      "normal_workspace": {
+        "all": {
+          "submit_to_result_ms": {
+            "count": 18,
+            "median_ms": 279.05,
+            "min_ms": 179,
+            "max_ms": 375.3,
+            "over_2000_ms": 0
+          },
+          "scoring_ms": {
+            "count": 18,
+            "median_ms": 119.91,
+            "min_ms": 91.52,
+            "max_ms": 193.44,
+            "over_2000_ms": 0
+          },
+          "score_row_ms": {
+            "count": 18,
+            "median_ms": 111.12,
+            "min_ms": 85.72,
+            "max_ms": 176.1,
+            "over_2000_ms": 0
+          },
+          "predict_proba_ms": {
+            "count": 18,
+            "median_ms": 8.13,
+            "min_ms": 4.94,
+            "max_ms": 11.43,
+            "over_2000_ms": 0
+          },
+          "shap_ms": {
+            "count": 18,
+            "median_ms": 11.55,
+            "min_ms": 7.89,
+            "max_ms": 15.42,
+            "over_2000_ms": 0
+          },
+          "audit_end_session_ms": {
+            "count": 18,
+            "median_ms": 18.28,
+            "min_ms": 15.58,
+            "max_ms": 22.64,
+            "over_2000_ms": 0
+          }
+        },
+        "first": {
+          "submit_to_result_ms": {
+            "count": 3,
+            "median_ms": 295.8,
+            "min_ms": 292,
+            "max_ms": 375.3,
+            "over_2000_ms": 0
+          },
+          "scoring_ms": {
+            "count": 3,
+            "median_ms": 132.68,
+            "min_ms": 132.48,
+            "max_ms": 193.44,
+            "over_2000_ms": 0
+          },
+          "score_row_ms": {
+            "count": 3,
+            "median_ms": 116.79,
+            "min_ms": 116.14,
+            "max_ms": 176.1,
+            "over_2000_ms": 0
+          },
+          "predict_proba_ms": {
+            "count": 3,
+            "median_ms": 10.39,
+            "min_ms": 10.21,
+            "max_ms": 11.15,
+            "over_2000_ms": 0
+          },
+          "shap_ms": {
+            "count": 3,
+            "median_ms": 10.92,
+            "min_ms": 9.93,
+            "max_ms": 14.13,
+            "over_2000_ms": 0
+          },
+          "audit_end_session_ms": {
+            "count": 3,
+            "median_ms": 18.26,
+            "min_ms": 18.18,
+            "max_ms": 18.83,
+            "over_2000_ms": 0
+          }
+        },
+        "later": {
+          "submit_to_result_ms": {
+            "count": 15,
+            "median_ms": 278.1,
+            "min_ms": 179,
+            "max_ms": 328.9,
+            "over_2000_ms": 0
+          },
+          "scoring_ms": {
+            "count": 15,
+            "median_ms": 117.65,
+            "min_ms": 91.52,
+            "max_ms": 155.85,
+            "over_2000_ms": 0
+          },
+          "score_row_ms": {
+            "count": 15,
+            "median_ms": 109.32,
+            "min_ms": 85.72,
+            "max_ms": 145.51,
+            "over_2000_ms": 0
+          },
+          "predict_proba_ms": {
+            "count": 15,
+            "median_ms": 7.88,
+            "min_ms": 4.94,
+            "max_ms": 11.43,
+            "over_2000_ms": 0
+          },
+          "shap_ms": {
+            "count": 15,
+            "median_ms": 11.77,
+            "min_ms": 7.89,
+            "max_ms": 15.42,
+            "over_2000_ms": 0
+          },
+          "audit_end_session_ms": {
+            "count": 15,
+            "median_ms": 18.31,
+            "min_ms": 15.58,
+            "max_ms": 22.64,
+            "over_2000_ms": 0
+          }
+        }
+      },
+      "clean_extraction_with_pytest": {
+        "all": {
+          "submit_to_result_ms": {
+            "count": 18,
+            "median_ms": 310.55,
+            "min_ms": 262.7,
+            "max_ms": 411.6,
+            "over_2000_ms": 0
+          },
+          "scoring_ms": {
+            "count": 18,
+            "median_ms": 134.9,
+            "min_ms": 113.48,
+            "max_ms": 169.07,
+            "over_2000_ms": 0
+          },
+          "score_row_ms": {
+            "count": 18,
+            "median_ms": 123.6,
+            "min_ms": 104.49,
+            "max_ms": 154.87,
+            "over_2000_ms": 0
+          },
+          "predict_proba_ms": {
+            "count": 18,
+            "median_ms": 8.92,
+            "min_ms": 7.03,
+            "max_ms": 14.44,
+            "over_2000_ms": 0
+          },
+          "shap_ms": {
+            "count": 18,
+            "median_ms": 11.49,
+            "min_ms": 7,
+            "max_ms": 13.9,
+            "over_2000_ms": 0
+          },
+          "audit_end_session_ms": {
+            "count": 18,
+            "median_ms": 17.49,
+            "min_ms": 16.06,
+            "max_ms": 108.51,
+            "over_2000_ms": 0
+          }
+        },
+        "first": {
+          "submit_to_result_ms": {
+            "count": 3,
+            "median_ms": 327.7,
+            "min_ms": 279,
+            "max_ms": 411.6,
+            "over_2000_ms": 0
+          },
+          "scoring_ms": {
+            "count": 3,
+            "median_ms": 157.12,
+            "min_ms": 136.17,
+            "max_ms": 169.07,
+            "over_2000_ms": 0
+          },
+          "score_row_ms": {
+            "count": 3,
+            "median_ms": 141.63,
+            "min_ms": 121.82,
+            "max_ms": 154.87,
+            "over_2000_ms": 0
+          },
+          "predict_proba_ms": {
+            "count": 3,
+            "median_ms": 10.97,
+            "min_ms": 9,
+            "max_ms": 14.44,
+            "over_2000_ms": 0
+          },
+          "shap_ms": {
+            "count": 3,
+            "median_ms": 13.51,
+            "min_ms": 11.35,
+            "max_ms": 13.9,
+            "over_2000_ms": 0
+          },
+          "audit_end_session_ms": {
+            "count": 3,
+            "median_ms": 17.95,
+            "min_ms": 16.23,
+            "max_ms": 108.51,
+            "over_2000_ms": 0
+          }
+        },
+        "later": {
+          "submit_to_result_ms": {
+            "count": 15,
+            "median_ms": 310.1,
+            "min_ms": 262.7,
+            "max_ms": 312.4,
+            "over_2000_ms": 0
+          },
+          "scoring_ms": {
+            "count": 15,
+            "median_ms": 132.05,
+            "min_ms": 113.48,
+            "max_ms": 153.76,
+            "over_2000_ms": 0
+          },
+          "score_row_ms": {
+            "count": 15,
+            "median_ms": 123.2,
+            "min_ms": 104.49,
+            "max_ms": 141.29,
+            "over_2000_ms": 0
+          },
+          "predict_proba_ms": {
+            "count": 15,
+            "median_ms": 8.88,
+            "min_ms": 7.03,
+            "max_ms": 9.96,
+            "over_2000_ms": 0
+          },
+          "shap_ms": {
+            "count": 15,
+            "median_ms": 11.43,
+            "min_ms": 7,
+            "max_ms": 13.16,
+            "over_2000_ms": 0
+          },
+          "audit_end_session_ms": {
+            "count": 15,
+            "median_ms": 17.44,
+            "min_ms": 16.06,
+            "max_ms": 30.6,
+            "over_2000_ms": 0
+          }
+        }
+      }
+    }
+  },
+  "focused_transport_with_automatic_watcher": {
+    "normal_workspace": [
+      {
+        "case": "approve",
+        "viewport": "1440x900",
+        "launch": 1,
+        "submission": 1,
+        "submit_to_result_ms": 326.6,
+        "suite_active_around_measurement": null,
+        "audit_finished_from_submit_ms": 197.1,
+        "scoring_ms": 163.06339999999864,
+        "audit_end_session_ms": 18.793099999982132,
+        "next_steps_enqueued_ms": 226,
+        "next_steps_runtime_send_ms": 230,
+        "next_steps_socket_sent_ms": 314.1,
+        "next_steps_chrome_after_client_frame_ms": 301.1
+      },
+      {
+        "case": "decline",
+        "viewport": "1440x900",
+        "launch": 1,
+        "submission": 2,
+        "submit_to_result_ms": 263,
+        "suite_active_around_measurement": null,
+        "audit_finished_from_submit_ms": 144.4,
+        "scoring_ms": 110.61919999997372,
+        "audit_end_session_ms": 17.231200000026092,
+        "next_steps_enqueued_ms": 166.9,
+        "next_steps_runtime_send_ms": 252.5,
+        "next_steps_socket_sent_ms": 252.5,
+        "next_steps_chrome_after_client_frame_ms": 244.6
+      },
+      {
+        "case": "decline",
+        "viewport": "390x844",
+        "launch": 2,
+        "submission": 1,
+        "submit_to_result_ms": 195,
+        "suite_active_around_measurement": null,
+        "audit_finished_from_submit_ms": 150.2,
+        "scoring_ms": 117.61749999999438,
+        "audit_end_session_ms": 16.600999999980104,
+        "next_steps_enqueued_ms": 176.8,
+        "next_steps_runtime_send_ms": 177.8,
+        "next_steps_socket_sent_ms": 177.8,
+        "next_steps_chrome_after_client_frame_ms": 173.4
+      },
+      {
+        "case": "approve_with_verification",
+        "viewport": "390x844",
+        "launch": 2,
+        "submission": 2,
+        "submit_to_result_ms": 278.7,
+        "suite_active_around_measurement": null,
+        "audit_finished_from_submit_ms": 148.6,
+        "scoring_ms": 114.85640000000785,
+        "audit_end_session_ms": 18.469399999958114,
+        "next_steps_enqueued_ms": 169.7,
+        "next_steps_runtime_send_ms": 261.7,
+        "next_steps_socket_sent_ms": 261.7,
+        "next_steps_chrome_after_client_frame_ms": 255.2
+      },
+      {
+        "case": "approve_with_verification",
+        "viewport": "1440x900",
+        "launch": 3,
+        "submission": 1,
+        "submit_to_result_ms": 2962.1,
+        "suite_active_around_measurement": null,
+        "audit_finished_from_submit_ms": 236.1,
+        "scoring_ms": 200.9763000000362,
+        "audit_end_session_ms": 17.941500000006272,
+        "next_steps_enqueued_ms": 258.4,
+        "next_steps_runtime_send_ms": 2948.9,
+        "next_steps_socket_sent_ms": 2948.9,
+        "next_steps_chrome_after_client_frame_ms": 2942.8
+      },
+      {
+        "case": "approve",
+        "viewport": "390x844",
+        "launch": 3,
+        "submission": 2,
+        "submit_to_result_ms": 212.5,
+        "suite_active_around_measurement": null,
+        "audit_finished_from_submit_ms": 149.1,
+        "scoring_ms": 111.62219999999934,
+        "audit_end_session_ms": 21.749800000009145,
+        "next_steps_enqueued_ms": 177.2,
+        "next_steps_runtime_send_ms": 180.2,
+        "next_steps_socket_sent_ms": 181.2,
+        "next_steps_chrome_after_client_frame_ms": 188.9
+      }
+    ],
+    "clean_extraction_with_pytest": [
+      {
+        "case": "approve",
+        "viewport": "1440x900",
+        "launch": 1,
+        "submission": 1,
+        "submit_to_result_ms": 1928.5,
+        "suite_active_around_measurement": true,
+        "audit_finished_from_submit_ms": 168.2,
+        "scoring_ms": 134.75519999997232,
+        "audit_end_session_ms": 16.621500000042033,
+        "next_steps_enqueued_ms": 185.2,
+        "next_steps_runtime_send_ms": 1920.5,
+        "next_steps_socket_sent_ms": 1921.5,
+        "next_steps_chrome_after_client_frame_ms": 1915.7
+      },
+      {
+        "case": "decline",
+        "viewport": "1440x900",
+        "launch": 1,
+        "submission": 2,
+        "submit_to_result_ms": 295.2,
+        "suite_active_around_measurement": true,
+        "audit_finished_from_submit_ms": 173.3,
+        "scoring_ms": 139.86450000004425,
+        "audit_end_session_ms": 16.101899999966918,
+        "next_steps_enqueued_ms": 192.3,
+        "next_steps_runtime_send_ms": 283.6,
+        "next_steps_socket_sent_ms": 284.6,
+        "next_steps_chrome_after_client_frame_ms": 281.5
+      },
+      {
+        "case": "decline",
+        "viewport": "390x844",
+        "launch": 2,
+        "submission": 1,
+        "submit_to_result_ms": 212.8,
+        "suite_active_around_measurement": true,
+        "audit_finished_from_submit_ms": 161.6,
+        "scoring_ms": 129.90419999994174,
+        "audit_end_session_ms": 16.15500000002612,
+        "next_steps_enqueued_ms": 181.6,
+        "next_steps_runtime_send_ms": 183.6,
+        "next_steps_socket_sent_ms": 183.6,
+        "next_steps_chrome_after_client_frame_ms": 188.1
+      },
+      {
+        "case": "approve_with_verification",
+        "viewport": "390x844",
+        "launch": 2,
+        "submission": 2,
+        "submit_to_result_ms": 295.8,
+        "suite_active_around_measurement": true,
+        "audit_finished_from_submit_ms": 154.4,
+        "scoring_ms": 121.68800000006286,
+        "audit_end_session_ms": 15.514299999949799,
+        "next_steps_enqueued_ms": 174.4,
+        "next_steps_runtime_send_ms": 268.6,
+        "next_steps_socket_sent_ms": 268.6,
+        "next_steps_chrome_after_client_frame_ms": 267
+      },
+      {
+        "case": "approve_with_verification",
+        "viewport": "1440x900",
+        "launch": 3,
+        "submission": 1,
+        "submit_to_result_ms": 244.5,
+        "suite_active_around_measurement": true,
+        "audit_finished_from_submit_ms": 178.4,
+        "scoring_ms": 145.5435000000307,
+        "audit_end_session_ms": 15.677099999948041,
+        "next_steps_enqueued_ms": 197.4,
+        "next_steps_runtime_send_ms": 202.4,
+        "next_steps_socket_sent_ms": 202.4,
+        "next_steps_chrome_after_client_frame_ms": 219.8
+      },
+      {
+        "case": "approve",
+        "viewport": "390x844",
+        "launch": 3,
+        "submission": 2,
+        "submit_to_result_ms": 278.8,
+        "suite_active_around_measurement": true,
+        "audit_finished_from_submit_ms": 155.5,
+        "scoring_ms": 121.49550000003728,
+        "audit_end_session_ms": 16.2131000000727,
+        "next_steps_enqueued_ms": 171.5,
+        "next_steps_runtime_send_ms": 262.5,
+        "next_steps_socket_sent_ms": 262.5,
+        "next_steps_chrome_after_client_frame_ms": 259.9
+      }
+    ]
+  },
+  "original_configuration_timeout": {
+    "case": "approve_with_verification",
+    "viewport": "1440x900",
+    "browser_assertion_wait_ms": 5000,
+    "completed_timed_observation": false,
+    "stack_snapshots": 2,
+    "stack_snapshots_in_module_watcher": 1,
+    "server_stack_excerpt": [
+      "streamlit\\watcher\\local_sources_watcher.py\", line 348 in get_module_paths",
+      "streamlit\\watcher\\local_sources_watcher.py\", line 281 in update_watched_modules",
+      "streamlit\\runtime\\app_session.py\", line 843 in _handle_scriptrunner_event_on_event_loop"
+    ],
+    "scoring_and_audit_finished": true
+  },
+  "prior_archive_smoke": [
+    {
+      "case": "approve",
+      "viewport": "1440x900",
+      "submit_to_result_ms": 2642.7,
+      "suite_active_around_measurement": null
+    },
+    {
+      "case": "decline",
+      "viewport": "1440x900",
+      "submit_to_result_ms": 322.7,
+      "suite_active_around_measurement": null
+    },
+    {
+      "case": "approve_with_verification",
+      "viewport": "1440x900",
+      "submit_to_result_ms": 363.3,
+      "suite_active_around_measurement": null
+    },
+    {
+      "case": "approve",
+      "viewport": "390x844",
+      "submit_to_result_ms": 344,
+      "suite_active_around_measurement": null
+    },
+    {
+      "case": "decline",
+      "viewport": "390x844",
+      "submit_to_result_ms": 309.6,
+      "suite_active_around_measurement": null
+    },
+    {
+      "case": "approve_with_verification",
+      "viewport": "390x844",
+      "submit_to_result_ms": 327,
+      "suite_active_around_measurement": null
+    }
+  ],
+  "report_note": "With automatic source watching, a first result took 2.962 s after the audit finished at 0.236 s and the app queued the next steps at 0.258 s. A separate timeout captured Streamlit's source watcher blocking the server event loop. With source watching disabled, the first-submit median fell from 1.912 to 0.296 s in the workspace and from 2.112 to 0.328 s alongside pytest. All 36 revised replays met two seconds."
+}

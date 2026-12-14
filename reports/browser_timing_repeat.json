@@ -1,0 +1,105 @@
+{
+  "verified_at": "2026-11-19T20:58:03.594351+00:00",
+  "platform": "Windows-10-10.0.22631-SP0",
+  "python": "3.11.9",
+  "scope": "Fresh local server per condition; three supplied cases once at each viewport; isolated SQLite per server. OMP_NUM_THREADS=1 in both conditions.",
+  "measurement": "Browser performance clock from Submit click to the first frame containing the rendered decision, next steps and expected verification alert.",
+  "clean_extraction_archive_sha256": "d532ae197d23b36019d2c6e415bac834bb1b5b8671b2e178577f03a58387db0b",
+  "normal_workspace": {
+    "browser": "Chrome 157.0.8103.79",
+    "runs": [
+      {
+        "case": "approve",
+        "viewport": "1440x900",
+        "submit_to_result_ms": 2178.4,
+        "suite_active_around_measurement": null
+      },
+      {
+        "case": "decline",
+        "viewport": "1440x900",
+        "submit_to_result_ms": 262.1,
+        "suite_active_around_measurement": null
+      },
+      {
+        "case": "approve_with_verification",
+        "viewport": "1440x900",
+        "submit_to_result_ms": 294.2,
+        "suite_active_around_measurement": null
+      },
+      {
+        "case": "approve",
+        "viewport": "390x844",
+        "submit_to_result_ms": 279.9,
+        "suite_active_around_measurement": null
+      },
+      {
+        "case": "decline",
+        "viewport": "390x844",
+        "submit_to_result_ms": 262.8,
+        "suite_active_around_measurement": null
+      },
+      {
+        "case": "approve_with_verification",
+        "viewport": "390x844",
+        "submit_to_result_ms": 195.7,
+        "suite_active_around_measurement": null
+      }
+    ],
+    "summary": {
+      "count": 6,
+      "median_ms": 271.35,
+      "min_ms": 195.7,
+      "max_ms": 2178.4,
+      "over_2000_ms": 1
+    }
+  },
+  "clean_extraction_with_test_suite": {
+    "browser": "Chrome 157.0.8103.79",
+    "runs": [
+      {
+        "case": "approve",
+        "viewport": "1440x900",
+        "submit_to_result_ms": 2743.1,
+        "suite_active_around_measurement": true
+      },
+      {
+        "case": "decline",
+        "viewport": "1440x900",
+        "submit_to_result_ms": 310.9,
+        "suite_active_around_measurement": true
+      },
+      {
+        "case": "approve_with_verification",
+        "viewport": "1440x900",
+        "submit_to_result_ms": 346.0,
+        "suite_active_around_measurement": true
+      },
+      {
+        "case": "approve",
+        "viewport": "390x844",
+        "submit_to_result_ms": 376.5,
+        "suite_active_around_measurement": true
+      },
+      {
+        "case": "decline",
+        "viewport": "390x844",
+        "submit_to_result_ms": 311.2,
+        "suite_active_around_measurement": true
+      },
+      {
+        "case": "approve_with_verification",
+        "viewport": "390x844",
+        "submit_to_result_ms": 395,
+        "suite_active_around_measurement": true
+      }
+    ],
+    "suite": "103 passed, 19 warnings in 52.55s",
+    "summary": {
+      "count": 6,
+      "median_ms": 361.25,
+      "min_ms": 310.9,
+      "max_ms": 2743.1,
+      "over_2000_ms": 1
+    }
+  }
+}

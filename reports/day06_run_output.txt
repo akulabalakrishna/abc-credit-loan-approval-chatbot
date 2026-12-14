@@ -1,0 +1,56 @@
+Day 6 run 2026-11-03 | train part 86,727 rows | steps ['calibrate', 'evaluate', 'oof', 'shap', 'threshold']
+Out-of-fold probabilities (outer 5-fold; calibrators fitted inside each fold):
+  OOF none      ROC 0.7831 | PR 0.1714 | Brier 0.04651
+  OOF sigmoid   ROC 0.7831 | PR 0.1713 | Brier 0.04651
+  OOF isotonic  ROC 0.7820 | PR 0.1686 | Brier 0.04654
+Calibration (OOF): none Brier 0.04651 ECE 0.31pp | sigmoid Brier 0.04651 ECE 0.32pp | isotonic Brier 0.04654 ECE 0.08pp -> chosen: none
+  saved calibrated model (none) -> models/model.joblib; Day 5 model kept as model_uncalibrated.joblib
+  example p=0.100 LTV=88.0 -> ["The loan covers a high share of the vehicle's price; a larger down payment would help.", 'Loans for this vehicle model have needed extra checks more often in the past.', 'The loan amount is large compared with loans we usually approve.']
+  example p=0.018 LTV=71.3 -> ['Your overall application profile compared with similar past applications.', 'Your overall application profile compared with similar past applications.', 'Your overall application profile compared with similar past applications.']
+  example p=0.062 LTV=83.5 -> ['The loan amount is large compared with loans we usually approve.', "The loan covers a high share of the vehicle's price; a larger down payment would help.", 'Loans for this vehicle model have needed extra checks more often in the past.']
+  cost-optimal             t=0.180 approve 95.4% recall 20.8% precision 23.8% cost 52.55 lakh/10k
+  max F2                   t=0.080 approve 79.5% recall 57.4% precision 14.7% cost 61.99 lakh/10k
+  recall >= 60% (chosen)   t=0.070 approve 75.7% recall 62.5% precision 13.5% cost 66.62 lakh/10k
+  0.5                      t=0.500 approve 100.0% recall 0.0% precision 0.0% cost 56.79 lakh/10k
+  sensitivity: 3:1 -> t=0.270 recall 6.9% (chosen t costs +73.5%); 5:1 -> t=0.180 recall 20.8% (chosen t costs +26.8%); 10:1 -> t=0.085 recall 55.0% (chosen t costs +2.4%)
+  bands: approve <0.07, review <0.1031, shares {'approve': 0.757, 'review': 0.1, 'decline': 0.143}, declines caught {'auto_decline': 0.4548047389205792, 'review': 0.17046950416849496}
+  threshold 0.07 frozen in models/metadata.json (version 1.1.0)
+Pseudo-test evaluation (one time):
+  ROC 0.7836 PR 0.1843 KS 0.4302 Gini 0.5673 Brier 0.04631 | recall@t 61.1% (CI 58.5-64.1) precision 13.3% approve 75.8%
+  confusion [[16000, 4542], [443, 697]]
+Wrote reports/evaluation.md and updated models/metadata.json
+
+Day 6 run 2026-11-03 | train part 86,727 rows | steps ['evaluate', 'shap']
+Calibration (OOF): none Brier 0.04651 ECE 0.31pp | sigmoid Brier 0.04651 ECE 0.32pp | isotonic Brier 0.04654 ECE 0.08pp -> chosen: none
+  example p=0.100 LTV=88.0 -> ["The loan covers a high share of the vehicle's price; a larger down payment would help.", 'Loans for this vehicle model have needed extra checks more often in the past.', 'The loan amount is large compared with loans we usually approve.']
+  example p=0.018 LTV=71.3 -> ['Your overall application profile compared with similar past applications.', 'How applications with similar details have been assessed before.', 'The combination of loan details you provided.']
+  example p=0.062 LTV=83.5 -> ['The loan amount is large compared with loans we usually approve.', "The loan covers a high share of the vehicle's price; a larger down payment would help.", 'Loans for this vehicle model have needed extra checks more often in the past.']
+Pseudo-test evaluation (one time):
+  note: pseudo-test was already scored on 2026-11-03T11:50:00; re-running with the same frozen model/threshold
+  ROC 0.7836 PR 0.1843 KS 0.4302 Gini 0.5673 Brier 0.04631 | recall@t 61.1% (CI 58.5-64.1) precision 13.3% approve 75.8%
+  confusion [[16000, 4542], [443, 697]]
+Wrote reports/evaluation.md and updated models/metadata.json
+
+Day 6 run 2026-11-03 | train part 86,727 rows | steps ['calibrate', 'evaluate', 'oof', 'shap', 'threshold']
+Out-of-fold probabilities (outer 5-fold; calibrators fitted inside each fold):
+  OOF none      ROC 0.7831 | PR 0.1714 | Brier 0.04651
+  OOF sigmoid   ROC 0.7831 | PR 0.1713 | Brier 0.04651
+  OOF isotonic  ROC 0.7820 | PR 0.1686 | Brier 0.04654
+Calibration (OOF): none Brier 0.04651 ECE 0.31pp | sigmoid Brier 0.04651 ECE 0.32pp | isotonic Brier 0.04654 ECE 0.08pp -> chosen: none
+  saved model (calibration: none) -> models/model.joblib
+  example p=0.100 LTV=88.0 -> ["The loan covers a high share of the vehicle's price; a larger down payment would help.", 'Loans for this vehicle model have needed extra checks more often in the past.', 'The loan amount is large compared with loans we usually approve.']
+  example p=0.018 LTV=71.3 -> ['Your overall application profile compared with similar past applications.', 'How applications with similar details have been assessed before.', 'The combination of loan details you provided.']
+  example p=0.062 LTV=83.5 -> ['The loan amount is large compared with loans we usually approve.', "The loan covers a high share of the vehicle's price; a larger down payment would help.", 'Loans for this vehicle model have needed extra checks more often in the past.']
+  cost-optimal             t=0.180 approve 95.4% recall 20.8% precision 23.8% cost 52.55 lakh/10k
+  max F2                   t=0.080 approve 79.5% recall 57.4% precision 14.7% cost 61.99 lakh/10k
+  recall >= 60% (chosen)   t=0.070 approve 75.7% recall 62.5% precision 13.5% cost 66.62 lakh/10k
+  0.5                      t=0.500 approve 100.0% recall 0.0% precision 0.0% cost 56.79 lakh/10k
+  sensitivity: 3:1 -> t=0.270 recall 6.9% (chosen t costs +73.5%); 5:1 -> t=0.180 recall 20.8% (chosen t costs +26.8%); 10:1 -> t=0.085 recall 55.0% (chosen t costs +2.4%)
+  bands: approve <0.07, review <0.1031, shares {'approve': 0.757, 'review': 0.1, 'decline': 0.143}, declines caught {'auto_decline': 0.4548047389205792, 'review': 0.17046950416849496}
+  threshold 0.07 frozen in models/metadata.json (version 1.1.0)
+Pseudo-test evaluation (one time):
+  note: pseudo-test was already scored on 2026-11-03T11:50:58; re-running with the same frozen model/threshold
+  ROC 0.7836 PR 0.1843 KS 0.4302 Gini 0.5673 Brier 0.04631 | recall@t 61.1% (CI 58.5-64.1) precision 13.3% approve 75.8%
+  confusion [[16000, 4542], [443, 697]]
+Wrote reports/evaluation.md and updated models/metadata.json
+

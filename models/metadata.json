@@ -1,0 +1,216 @@
+{
+  "model_version": "1.2.0",
+  "created": "2026-11-03",
+  "model_type": "LGBMClassifier inside an imblearn Pipeline",
+  "model_name": "LightGBM tuned",
+  "pipeline_steps": [
+    "clean",
+    "features",
+    "encode",
+    "model"
+  ],
+  "questions": [
+    "age",
+    "vehicle",
+    "down_payment",
+    "pincode",
+    "past_loans"
+  ],
+  "required_inputs": [
+    "Age",
+    "Model_Description",
+    "Loan_Amount",
+    "LTV",
+    "Pincode",
+    "PAST_LOANS_ACTIVE"
+  ],
+  "pincode_encoding": "pin3_cat",
+  "features": [
+    "Model_Description",
+    "veh_make",
+    "veh_product",
+    "veh_variant",
+    "engine_cc",
+    "brake_type",
+    "is_bs6",
+    "is_electric",
+    "model_price",
+    "down_payment",
+    "vehicle_price",
+    "Loan_Amount",
+    "LTV",
+    "Loan_Amount_is_missing",
+    "LTV_is_missing",
+    "tier_rank",
+    "pin3",
+    "Age",
+    "age_band",
+    "Age_outside_policy",
+    "Age_is_missing",
+    "PAST_LOANS_ACTIVE"
+  ],
+  "categorical_features": [
+    "Model_Description",
+    "veh_make",
+    "veh_product",
+    "veh_variant",
+    "brake_type",
+    "pin3",
+    "PAST_LOANS_ACTIVE"
+  ],
+  "imbalance": "none",
+  "params": {
+    "learning_rate": 0.019345293202113298,
+    "num_leaves": 109,
+    "min_child_samples": 354,
+    "colsample_bytree": 0.40735262280448103,
+    "subsample": 0.6337613714084126,
+    "reg_alpha": 0.004450623780313835,
+    "reg_lambda": 0.004998641463059384,
+    "min_split_gain": 0.2659693896106381,
+    "cat_smooth": 12.612995169745496,
+    "min_data_per_group": 101,
+    "n_estimators": 204,
+    "subsample_freq": 1,
+    "random_state": 42
+  },
+  "untuned_cv": {
+    "roc_auc_mean": 0.7681081518,
+    "pr_auc_mean": 0.1539380742,
+    "gap": 0.1902312713
+  },
+  "optuna": {
+    "trials": 60,
+    "best_cv_pr_auc": 0.17376887630219176,
+    "best_iters": [
+      193,
+      88,
+      173,
+      152,
+      210
+    ]
+  },
+  "latency_ms": {
+    "ms_mean": 135.46863740000117,
+    "ms_sd": 16.148605065593937,
+    "ms_p95": 159.78048999922973,
+    "model_ms_mean": 8.646022799952334,
+    "model_ms_p95": 11.956204999569309,
+    "ms_batch_per_row": 0.22156790000008186
+  },
+  "threshold": 0.07,
+  "training_data": {
+    "path": "data\\training_data.csv",
+    "sha256": "5b0d329d9ebaaa81ab0e030f7d97093cc4d27be8eadbefba5f7436985446fd6b",
+    "split_file": "data\\split_ids.json",
+    "split_rule": "sklearn train_test_split(test_size=0.2, stratify=y, random_state=42) on prepare_training_data(read_raw_csv()) rows",
+    "n_train": 108409,
+    "declined_train": 5698,
+    "n_pseudo_test_held_out": 0
+  },
+  "versions": {
+    "python": "3.11.9",
+    "scikit-learn": "1.9.1",
+    "lightgbm": "4.7.0",
+    "pandas": "3.1.0",
+    "numpy": "2.4.6",
+    "optuna": "5.0.0"
+  },
+  "updated": "2026-11-03",
+  "calibration": {
+    "method": "none",
+    "fitted_with": "CalibratedClassifierCV(cv=5 stratified, ensemble=False)",
+    "oof_brier_uncalibrated": 0.04651402472857519,
+    "oof_brier_chosen": 0.04651402472857519
+  },
+  "threshold_rule": "cheapest threshold (5:1 cost) with out-of-fold DECLINED recall >= 60%",
+  "threshold_oof": {
+    "recall": 0.6253,
+    "precision": 0.1354,
+    "approval_rate": 0.7573,
+    "f2": 0.3628
+  },
+  "bands": {
+    "approve_below": 0.07,
+    "decline_at_or_above": 0.1031,
+    "oof_share": {
+      "approve": 0.7573420042201391,
+      "review": 0.09999192869579254,
+      "decline": 0.1426660670840684
+    }
+  },
+  "cost_assumptions": {
+    "loan_inr": 90037,
+    "loan_source": "median Loan_Amount of the 80% train part",
+    "default_rate_if_wrongly_approved": 0.3,
+    "default_rate_note": "assumed: share of underwriting-declined applicants who would default if approved",
+    "loss_given_default": 0.4,
+    "lgd_note": "assumed: secured two-wheeler loan, loss after repossession and resale (~60% recovery)",
+    "net_margin_2y": 0.024,
+    "margin_note": "assumed: net interest margin over the 24-month loan after funding, operating and collection costs, as a share of the loan",
+    "C_FN_inr": 10804,
+    "C_FP_inr": 2161,
+    "ratio": 5.0
+  },
+  "trained_on": "100% of labelled training data (frozen Day 5 settings, no re-tuning)",
+  "cv_100pct": {
+    "roc_auc": 0.7826,
+    "pr_auc": 0.1767,
+    "brier": 0.0464,
+    "mean_pred": 0.0522,
+    "observed": 0.0526,
+    "recall": 0.6246,
+    "precision": 0.1347,
+    "approval_rate": 0.7563
+  },
+  "agreement_with_80pct_model": {
+    "spearman": 0.9835,
+    "same_decision_share": 0.9547
+  },
+  "evaluated_model": {
+    "file": "models/model_80pct.joblib",
+    "n_train": 86727,
+    "declined_train": 4558,
+    "cv": {
+      "roc_auc_mean": 0.783286792958803,
+      "roc_auc_sd": 0.010904345014747007,
+      "pr_auc_mean": 0.17322342581583516,
+      "pr_auc_sd": 0.014563547525930799,
+      "brier_mean": 0.046514017272131246,
+      "brier_sd": 0.0004458171250596952,
+      "recall_05_mean": 0.0,
+      "precision_05_mean": 0.0,
+      "fold_roc_auc": [
+        0.7778,
+        0.7743,
+        0.7867,
+        0.7768,
+        0.8009
+      ]
+    },
+    "train_vs_cv": {
+      "train_roc_auc_mean": 0.8693093015713016,
+      "cv_roc_auc_mean": 0.783286792958803,
+      "gap": 0.0860225086124986,
+      "fold_train_roc_auc": [
+        0.8709,
+        0.8697,
+        0.8671,
+        0.8704,
+        0.8685
+      ]
+    },
+    "pseudo_test": {
+      "roc_auc": 0.7836,
+      "pr_auc": 0.1843,
+      "ks": 0.4302,
+      "gini": 0.5673,
+      "brier": 0.0463,
+      "recall": 0.6114,
+      "precision": 0.133,
+      "approval_rate": 0.7584,
+      "n": 21682
+    },
+    "note": "Honest generalisation estimate: this model never saw the pseudo-test rows."
+  }
+}

@@ -1,0 +1,86 @@
+{
+ "attrs": {
+  "rate": 0.24162900101466656,
+  "t": 0.07,
+  "t_acc": 0.52,
+  "c_fn": 10804,
+  "c_fp": 2161,
+  "n": 21682,
+  "declines": 1140,
+  "breakeven_ratio": 6.516499282639885
+ },
+ "rows": [
+  {
+   "method": "Approve everyone",
+   "cut_off": "-",
+   "accuracy": 0.9474218245549304,
+   "precision": 0.0,
+   "recall": 0.0,
+   "f1": 0.0,
+   "approval_rate": 1.0,
+   "fn": 1140.0,
+   "fp": 0.0,
+   "cost_per_app": 568.0546075085324
+  },
+  {
+   "method": "Random declines (mean of 100 draws)",
+   "cut_off": "same decline rate",
+   "accuracy": 0.731193616825016,
+   "precision": 0.0525615575491506,
+   "recall": 0.2415526315789474,
+   "f1": 0.0863364163662016,
+   "approval_rate": 0.7583709989853332,
+   "fn": 864.63,
+   "fp": 4963.63,
+   "cost_per_app": 925.5542362328198
+  },
+  {
+   "method": "LTV-only rule (decline highest LTV)",
+   "cut_off": "same decline rate",
+   "accuracy": 0.7622451803339175,
+   "precision": 0.11681618629509448,
+   "recall": 0.5368421052631579,
+   "f1": 0.1918796049537545,
+   "approval_rate": 0.7583709989853334,
+   "fn": 528.0,
+   "fp": 4627.0,
+   "cost_per_app": 724.2624757863666
+  },
+  {
+   "method": "Logistic regression, same 5 questions",
+   "cut_off": "same decline rate",
+   "accuracy": 0.7703625126833318,
+   "precision": 0.13361328497804925,
+   "recall": 0.6140350877192983,
+   "f1": 0.21947013638501334,
+   "approval_rate": 0.7583709989853334,
+   "fn": 440.0,
+   "fp": 4539.0,
+   "cost_per_app": 671.6418688312887
+  },
+  {
+   "method": "Our model, max-accuracy threshold (t = 0.52, from OOF)",
+   "cut_off": "t = 0.52",
+   "accuracy": 0.9474218245549304,
+   "precision": 0.0,
+   "recall": 0.0,
+   "f1": 0.0,
+   "approval_rate": 1.0,
+   "fn": 1140.0,
+   "fp": 0.0,
+   "cost_per_app": 568.0546075085324
+  },
+  {
+   "method": "**Our model, chosen threshold (t = 0.07)**",
+   "cut_off": "t = 0.07",
+   "accuracy": 0.7700857854441472,
+   "precision": 0.1330406566138576,
+   "recall": 0.6114035087719298,
+   "f1": 0.2185295500862204,
+   "approval_rate": 0.7583709989853334,
+   "fn": 443.0,
+   "fp": 4542.0,
+   "cost_per_app": 673.4357531593026
+  }
+ ]
+}

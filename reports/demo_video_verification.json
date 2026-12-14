@@ -1,0 +1,36 @@
+{
+  "status": "passed",
+  "path": "submission/demo.webm",
+  "sha256": "bdd1b1a15c4c628279228b60c98ee79248fa2861518c2d1d84de916d1ef61fec",
+  "duration_seconds": 53.6,
+  "capture": "Automated 1280 by 800 local Chromium walkthrough",
+  "cases": [
+    "approve",
+    "decline",
+    "approve_with_verification"
+  ],
+  "source": "Three supplied applicant records. Price and down payment are reconstructed from source loan amount and LTV.",
+  "browser_checks": [
+    "Pincode entered in a password input and shortened in the summary",
+    "Price edited using the same source-reconstructed value, with down payment retained",
+    "Each expected outcome and verification panel observed",
+    "Each restart returned to the first question"
+  ],
+  "visual_review": "Inspected 27 extracted frames covering the introduction, edit summary, all outcomes, and restart. Captions, the separate verification panel, and shortened pincodes were visible. Source IDs, full pincodes, contact values, and Admin credentials were absent from the inspected frames.",
+  "audit": {
+    "logged_cases": 3,
+    "matching_probabilities_and_verification": 3,
+    "masked_pincode_events": 3
+  },
+  "human_timing_sample_count": 0,
+  "capture_sha256": "d614bdb36da50936a9390c0659b8f4e2a8becc560b25bc7e6fc649a0b4a24665",
+  "submission_encoding": {
+    "codec": "VP9",
+    "width": 1280,
+    "height": 800,
+    "frames_per_second": 15,
+    "bytes": 1322711,
+    "duration_seconds": 53.734,
+    "playback_check": "Chrome decoded the compressed recording at representative timestamps. Compare frames retain legible captions and masked summary values."
+  }
+}

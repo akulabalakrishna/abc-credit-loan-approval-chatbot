@@ -1,0 +1,126 @@
+
+===== tune | 2026-11-21 22:25:37 =====
+[tune start] frozen hashes OK: 6 model files + 7 other frozen files
+train part: 86,727 rows, 4,558 DECLINED (5.26%)
+  [frozen] recomputed OOF vs saved reports/oof_predictions.csv: max |diff| = 0.00e+00
+  [a] fold cache built in 16s; features: ['Age', 'Loan_Amount', 'LTV', 'Net_salary', 'pincode_num', 'Qualifications', 'Employment_Type', 'Product_Code', 'Resident_Type', 'Final_Tier', 'Model_Variant', 'PAST_LOANS_ACTIVE', 'Make_Code', 'Model_Description']
+  [a] trial   1: best OOF log-loss 0.18058 | 8s
+  [a] trial   5: best OOF log-loss 0.17965 | 46s
+  [a] trial  10: best OOF log-loss 0.17965 | 67s
+  [a] trial  15: best OOF log-loss 0.17965 | 101s
+  [a] trial  20: best OOF log-loss 0.17956 | 136s
+  [a] trial  25: best OOF log-loss 0.17946 | 201s
+  [a] trial  30: best OOF log-loss 0.17943 | 239s
+  [a] trial  35: best OOF log-loss 0.17943 | 295s
+  [a] trial  40: best OOF log-loss 0.17942 | 355s
+  [a] trial  45: best OOF log-loss 0.17942 | 421s
+  [a] trial  50: best OOF log-loss 0.17942 | 471s
+  [a] trial  55: best OOF log-loss 0.17942 | 505s
+  [a] trial  60: best OOF log-loss 0.17931 | 563s
+  [a] 60 trials {'PRUNED': 37, 'COMPLETE': 23}; best mean fold log-loss 0.17931; trees 834; 579s total
+  [a] final OOF log-loss 0.17913 | ROC 0.7803 | PR 0.1696
+  [b] fold cache built in 26s; features: ['te_pin6', 'te_pin4', 'te_pin3', 'te_model', 'te_make', 'Age', 'Loan_Amount', 'LTV', 'Net_salary', 'pincode_num', 'Qualifications', 'Employment_Type', 'Product_Code', 'Resident_Type', 'Final_Tier', 'Model_Variant', 'PAST_LOANS_ACTIVE', 'Age_is_missing', 'Loan_Amount_is_missing', 'LTV_is_missing', 'Net_salary_is_missing', 'Age_outside_policy', 'ltv_x_loan', 'loan_to_salary', 'vehicle_price', 'age_band']
+  [b] trial   1: best OOF log-loss 0.17865 | 16s
+  [b] trial   5: best OOF log-loss 0.17836 | 90s
+  [b] trial  10: best OOF log-loss 0.17823 | 131s
+  [b] trial  15: best OOF log-loss 0.17799 | 187s
+  [b] trial  20: best OOF log-loss 0.17799 | 285s
+  [b] trial  25: best OOF log-loss 0.17797 | 365s
+  [b] trial  30: best OOF log-loss 0.17797 | 439s
+  [b] trial  35: best OOF log-loss 0.17797 | 507s
+  [b] trial  40: best OOF log-loss 0.17797 | 560s
+  [b] trial  45: best OOF log-loss 0.17797 | 643s
+  [b] trial  50: best OOF log-loss 0.17797 | 703s
+  [b] trial  55: best OOF log-loss 0.17797 | 757s
+  [b] trial  60: best OOF log-loss 0.17797 | 825s
+  [b] 60 trials {'COMPLETE': 38, 'PRUNED': 22}; best mean fold log-loss 0.17797; trees 748; 851s total
+  [b] final OOF log-loss 0.17793 | ROC 0.7848 | PR 0.1804
+  [c] fold cache built in 14s; features: ['Age', 'Loan_Amount', 'LTV', 'Net_salary', 'pincode_num', 'Qualifications', 'Employment_Type', 'Product_Code', 'Resident_Type', 'Final_Tier', 'Model_Variant', 'PAST_LOANS_ACTIVE', 'Age_is_missing', 'Loan_Amount_is_missing', 'LTV_is_missing', 'Net_salary_is_missing', 'Age_outside_policy', 'ltv_x_loan', 'loan_to_salary', 'vehicle_price', 'age_band', 'te_pin6', 'te_pin4', 'te_pin3', 'te_model', 'te_make']
+  [c] trial   1: best OOF log-loss 0.17889 | 169s
+  [c] trial   5: best OOF log-loss 0.17863 | 1264s
+  [c] 9 trials {'COMPLETE': 9}; best mean fold log-loss 0.17843; trees 772; 2994s total
+  [c] final OOF log-loss 0.17811 | ROC 0.7839 | PR 0.1816
+  [d] average of ['b', 'c']: OOF log-loss 0.17758
+  best challenger by OOF log-loss (fixed before the pseudo-test is scored): d
+  [frozen] t_acc 0.4925: OOF acc 94.744% vs approve-all 94.744% (2 rows flagged) | max OOF p 0.515, rows >= 0.5: 1 | t_risk 0.0700 | bands [0.07, 0.2125] coverage 78.6% auto-acc 94.81%
+  [a] t_acc 0.5000: OOF acc 94.747% vs approve-all 94.744% (4 rows flagged) | max OOF p 0.550, rows >= 0.5: 4 | t_risk 0.0750 | bands [0.075, 0.21] coverage 79.4% auto-acc 94.84%
+  [b] t_acc 0.4650: OOF acc 94.749% vs approve-all 94.744% (14 rows flagged) | max OOF p 0.514, rows >= 0.5: 3 | t_risk 0.0750 | bands [0.075, 0.215] coverage 79.9% auto-acc 94.83%
+  [c] t_acc 0.5725: OOF acc 94.749% vs approve-all 94.744% (18 rows flagged) | max OOF p 0.806, rows >= 0.5: 47 | t_risk 0.0725 | bands [0.0725, 0.2025] coverage 80.2% auto-acc 94.78%
+  [d] t_acc 0.5050: OOF acc 94.751% vs approve-all 94.744% (16 rows flagged) | max OOF p 0.599, rows >= 0.5: 23 | t_risk 0.0750 | bands [0.075, 0.2075] coverage 80.5% auto-acc 94.82%
+thresholds frozen -> accuracy_push_thresholds.json (sha256 b40e1285be3b)
+[tune end] frozen hashes OK: 6 model files + 7 other frozen files
+
+===== score | 2026-11-21 22:32:25 =====
+[score start] frozen hashes OK: 6 model files + 7 other frozen files
+  [frozen] pseudo-test probabilities vs data/predictions_pseudo_test.csv: max |diff| 5.0e-07
+  [a] fitted on 86,727 rows in 6s and scored 21,682 pseudo-test rows
+  [b] fitted on 86,727 rows in 8s and scored 21,682 pseudo-test rows
+  [c] fitted on 86,727 rows in 105s and scored 21,682 pseudo-test rows
+  [d] fitted on 86,727 rows in 2s and scored 21,682 pseudo-test rows
+  best challenger 'd': ROC 0.7909 vs frozen 0.7836; PR 0.1931 vs 0.1843 -> beats frozen on both: True
+  saved challenger 'd' -> models/challenger/ (sha256 4cd38d0705da)
+[score end] frozen hashes OK: 6 model files + 7 other frozen files
+
+===== report | 2026-11-21 22:32:36 =====
+[report start] frozen hashes OK: 6 model files + 7 other frozen files
+STEP 1 frozen: t_acc 0.4925 (OOF acc 94.744% vs approve-all 94.744%) | max p test 0.4720, rows >= 0.5: 0 | max p OOF 0.5146, rows >= 0.5: 1
+  Approve everyone                                        acc 94.742% [94.45, 95.03] | bal 50.0% | prec 0.0% rec 0.0% | MCC 0.000 | declined 0 | McNemar b=0 c=0 p=1 | matched
+  Frozen @ 0.07 (risk mode)                               acc 77.009% [76.43, 77.56] | bal 69.5% | prec 13.3% rec 61.1% | MCC 0.203 | declined 5239 | McNemar b=697 c=4542 p=0 | not reached
+  Frozen @ t_acc 0.4925                                   acc 94.742% [94.45, 95.03] | bal 50.0% | prec 0.0% rec 0.0% | MCC 0.000 | declined 0 | McNemar b=0 c=0 p=1 | matched
+  a. LightGBM, 14 raw fields @ t_acc 0.5000               acc 94.742% [94.45, 95.03] | bal 50.0% | prec 0.0% rec 0.0% | MCC 0.000 | declined 0 | McNemar b=0 c=0 p=1 | matched
+  b. LightGBM + target encoding @ t_acc 0.4650            acc 94.765% [94.47, 95.05] | bal 50.2% | prec 100.0% rec 0.4% | MCC 0.064 | declined 5 | McNemar b=5 c=0 p=0.0625 | beaten
+  c. CatBoost, rich fields @ t_acc 0.5725                 acc 94.756% [94.47, 95.05] | bal 50.1% | prec 100.0% rec 0.3% | MCC 0.050 | declined 3 | McNemar b=3 c=0 p=0.25 | beaten
+  d. Average of best two @ t_acc 0.5050                   acc 94.756% [94.46, 95.05] | bal 50.2% | prec 80.0% rec 0.4% | MCC 0.051 | declined 5 | McNemar b=4 c=1 p=0.375 | beaten
+  d. Average of best two @ t_risk 0.0750 (risk mode)      acc 78.715% [78.18, 79.25] | bal 69.5% | prec 14.0% rec 59.1% | MCC 0.209 | declined 4823 | McNemar b=674 c=4149 p=0 | not reached
+  bands frozen: lo 0.07 hi 0.2125 | test coverage 78.8% auto-acc 94.68% review/10k 2117 decline-band precision 28.0% | declines not auto-approved 61.1%
+  bands d: lo 0.075 hi 0.2075 | test coverage 80.7% auto-acc 94.74% review/10k 1929 decline-band precision 29.0% | declines not auto-approved 59.1%
+wrote accuracy_push.md
+[report end] frozen hashes OK: 6 model files + 7 other frozen files
+
+===== report | 2026-11-21 22:34:36 =====
+[report start] frozen hashes OK: 6 model files + 7 other frozen files
+STEP 1 frozen: t_acc 0.4925 (OOF acc 94.744% vs approve-all 94.744%) | max p test 0.4720, rows >= 0.5: 0 | max p OOF 0.5146, rows >= 0.5: 1
+  Approve everyone                                        acc 94.742% [94.45, 95.03] | bal 50.0% | prec 0.0% rec 0.0% | MCC 0.000 | declined 0 | McNemar b=0 c=0 p=1 | matched
+  Frozen @ 0.07 (risk mode)                               acc 77.009% [76.43, 77.56] | bal 69.5% | prec 13.3% rec 61.1% | MCC 0.203 | declined 5239 | McNemar b=697 c=4542 p=0 | not reached
+  Frozen @ t_acc 0.4925                                   acc 94.742% [94.45, 95.03] | bal 50.0% | prec 0.0% rec 0.0% | MCC 0.000 | declined 0 | McNemar b=0 c=0 p=1 | matched
+  a. LightGBM, 14 raw fields @ t_acc 0.5000               acc 94.742% [94.45, 95.03] | bal 50.0% | prec 0.0% rec 0.0% | MCC 0.000 | declined 0 | McNemar b=0 c=0 p=1 | matched
+  b. LightGBM + target encoding @ t_acc 0.4650            acc 94.765% [94.47, 95.05] | bal 50.2% | prec 100.0% rec 0.4% | MCC 0.064 | declined 5 | McNemar b=5 c=0 p=0.0625 | beaten
+  c. CatBoost, rich fields @ t_acc 0.5725                 acc 94.756% [94.47, 95.05] | bal 50.1% | prec 100.0% rec 0.3% | MCC 0.050 | declined 3 | McNemar b=3 c=0 p=0.25 | beaten
+  d. Average of best two @ t_acc 0.5050                   acc 94.756% [94.46, 95.05] | bal 50.2% | prec 80.0% rec 0.4% | MCC 0.051 | declined 5 | McNemar b=4 c=1 p=0.375 | beaten
+  d. Average of best two @ t_risk 0.0750 (risk mode)      acc 78.715% [78.18, 79.25] | bal 69.5% | prec 14.0% rec 59.1% | MCC 0.209 | declined 4823 | McNemar b=674 c=4149 p=0 | not reached
+  bands frozen: lo 0.07 hi 0.2125 | test coverage 78.8% auto-acc 94.68% review/10k 2117 decline-band precision 28.0% | declines not auto-approved 61.1%
+  bands d: lo 0.075 hi 0.2075 | test coverage 80.7% auto-acc 94.74% review/10k 1929 decline-band precision 29.0% | declines not auto-approved 59.1%
+wrote accuracy_push.md
+[report end] frozen hashes OK: 6 model files + 7 other frozen files
+
+===== report | 2026-11-21 22:34:50 =====
+[report start] frozen hashes OK: 6 model files + 7 other frozen files
+STEP 1 frozen: t_acc 0.4925 (OOF acc 94.744% vs approve-all 94.744%) | max p test 0.4720, rows >= 0.5: 0 | max p OOF 0.5146, rows >= 0.5: 1
+  Approve everyone                                        acc 94.742% [94.45, 95.03] | bal 50.0% | prec 0.0% rec 0.0% | MCC 0.000 | declined 0 | McNemar b=0 c=0 p=1 | matched
+  Frozen @ 0.07 (risk mode)                               acc 77.009% [76.43, 77.56] | bal 69.5% | prec 13.3% rec 61.1% | MCC 0.203 | declined 5239 | McNemar b=697 c=4542 p=0 | not reached
+  Frozen @ t_acc 0.4925                                   acc 94.742% [94.45, 95.03] | bal 50.0% | prec 0.0% rec 0.0% | MCC 0.000 | declined 0 | McNemar b=0 c=0 p=1 | matched
+  a. LightGBM, 14 raw fields @ t_acc 0.5000               acc 94.742% [94.45, 95.03] | bal 50.0% | prec 0.0% rec 0.0% | MCC 0.000 | declined 0 | McNemar b=0 c=0 p=1 | matched
+  b. LightGBM + target encoding @ t_acc 0.4650            acc 94.765% [94.47, 95.05] | bal 50.2% | prec 100.0% rec 0.4% | MCC 0.064 | declined 5 | McNemar b=5 c=0 p=0.0625 | beaten
+  c. CatBoost, rich fields @ t_acc 0.5725                 acc 94.756% [94.47, 95.05] | bal 50.1% | prec 100.0% rec 0.3% | MCC 0.050 | declined 3 | McNemar b=3 c=0 p=0.25 | beaten
+  d. Average of best two @ t_acc 0.5050                   acc 94.756% [94.46, 95.05] | bal 50.2% | prec 80.0% rec 0.4% | MCC 0.051 | declined 5 | McNemar b=4 c=1 p=0.375 | beaten
+  d. Average of best two @ t_risk 0.0750 (risk mode)      acc 78.715% [78.18, 79.25] | bal 69.5% | prec 14.0% rec 59.1% | MCC 0.209 | declined 4823 | McNemar b=674 c=4149 p=0 | not reached
+  bands frozen: lo 0.07 hi 0.2125 | test coverage 78.8% auto-acc 94.68% review/10k 2117 decline-band precision 28.0% | declines not auto-approved 61.1%
+  bands d: lo 0.075 hi 0.2075 | test coverage 80.7% auto-acc 94.74% review/10k 1929 decline-band precision 29.0% | declines not auto-approved 59.1%
+wrote accuracy_push.md
+[report end] frozen hashes OK: 6 model files + 7 other frozen files
+
+===== report | 2026-11-22 00:10:25 =====
+[report start] frozen hashes OK: 6 model files + 7 other frozen files
+STEP 1 frozen: t_acc 0.4925 (OOF acc 94.744% vs approve-all 94.744%) | max p test 0.4720, rows >= 0.5: 0 | max p OOF 0.5146, rows >= 0.5: 1
+  Approve everyone                                        acc 94.742% [94.45, 95.03] | bal 50.0% | prec 0.0% rec 0.0% | MCC 0.000 | declined 0 | McNemar b=0 c=0 p=1 | matched
+  Frozen @ 0.07 (risk mode)                               acc 77.009% [76.43, 77.56] | bal 69.5% | prec 13.3% rec 61.1% | MCC 0.203 | declined 5239 | McNemar b=697 c=4542 p=0 | not reached
+  Frozen @ t_acc 0.4925                                   acc 94.742% [94.45, 95.03] | bal 50.0% | prec 0.0% rec 0.0% | MCC 0.000 | declined 0 | McNemar b=0 c=0 p=1 | matched
+  a. LightGBM, 14 raw fields @ t_acc 0.5000               acc 94.742% [94.45, 95.03] | bal 50.0% | prec 0.0% rec 0.0% | MCC 0.000 | declined 0 | McNemar b=0 c=0 p=1 | matched
+  b. LightGBM + target encoding @ t_acc 0.4650            acc 94.765% [94.47, 95.05] | bal 50.2% | prec 100.0% rec 0.4% | MCC 0.064 | declined 5 | McNemar b=5 c=0 p=0.0625 | beaten
+  c. CatBoost, rich fields @ t_acc 0.5725                 acc 94.756% [94.47, 95.05] | bal 50.1% | prec 100.0% rec 0.3% | MCC 0.050 | declined 3 | McNemar b=3 c=0 p=0.25 | beaten
+  d. Average of best two @ t_acc 0.5050                   acc 94.756% [94.46, 95.05] | bal 50.2% | prec 80.0% rec 0.4% | MCC 0.051 | declined 5 | McNemar b=4 c=1 p=0.375 | beaten
+  d. Average of best two @ t_risk 0.0750 (risk mode)      acc 78.715% [78.18, 79.25] | bal 69.5% | prec 14.0% rec 59.1% | MCC 0.209 | declined 4823 | McNemar b=674 c=4149 p=0 | not reached
+  bands frozen: lo 0.07 hi 0.2125 | test coverage 78.8% auto-acc 94.68% review/10k 2117 decline-band precision 28.0% | declines not auto-approved 61.1%
+  bands d: lo 0.075 hi 0.2075 | test coverage 80.7% auto-acc 94.74% review/10k 1929 decline-band precision 29.0% | declines not auto-approved 59.1%
+wrote accuracy_push.md
+[report end] frozen hashes OK: 6 model files + 7 other frozen files

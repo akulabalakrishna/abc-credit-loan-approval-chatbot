@@ -1,0 +1,199 @@
+{
+  "log": {
+    "rows_in": 108423,
+    "blank_rows_dropped": 1,
+    "missing_or_invalid_target_dropped": 0,
+    "exact_duplicates_dropped": 13,
+    "conflicting_label_rows_kept": 6,
+    "rows_out": 108409,
+    "declined_out": 5698
+  },
+  "caps": {
+    "Loan_Amount": [
+      32389.0,
+      152076.36000000028
+    ],
+    "Net_salary": [
+      15000.0,
+      100000.0
+    ]
+  },
+  "medians": {
+    "Age": 32.0,
+    "Loan_Amount": 90074.0,
+    "LTV": 81.34,
+    "Net_salary": 30000.0
+  },
+  "categories": {
+    "Qualifications": [
+      "GRAD",
+      "HSC",
+      "OTHERS",
+      "PG",
+      "SSC",
+      "UG"
+    ],
+    "Employment_Type": [
+      "AGR",
+      "NPP",
+      "NREGI",
+      "PEN",
+      "SAL",
+      "SEP",
+      "STU"
+    ],
+    "Gender": [
+      "FEMALE",
+      "MALE"
+    ],
+    "Product_Code": [
+      "EB",
+      "MC",
+      "MO",
+      "SC"
+    ],
+    "Resident_Type": [
+      "L",
+      "O",
+      "R"
+    ],
+    "Final_Tier": [
+      "01 MEGAPOLIS (A)",
+      "02 MEGAPOLIS (B)",
+      "03 LARGE METRO",
+      "04 METRO",
+      "05 URBAN",
+      "06 SEMI-URBAN",
+      "07 RURAL"
+    ],
+    "Make_Code": [
+      "APACHE",
+      "CITY PLUS",
+      "JUPITER",
+      "MOPEDS",
+      "NTORQ",
+      "RADEON",
+      "RAIDER",
+      "RONIN",
+      "SPORT",
+      "TVS",
+      "ZEST"
+    ],
+    "Model_Description": [
+      "APACHE 200 4V 2CH - R MODE BSVI",
+      "APACHE RTR 160 2V BSVI DISC",
+      "APACHE RTR 160 2V BSVI DRUM",
+      "APACHE RTR 160 2V RM DISC BSVI",
+      "APACHE RTR 160 2V RM DISC BT BSVI",
+      "APACHE RTR 160 2V RM DRUM BSVI",
+      "APACHE RTR 160 4V DISC BT BSVI",
+      "APACHE RTR 180 RM BSVI",
+      "APACHE RTR 200 4V BSVI 2CH ABS",
+      "IQUBE EV",
+      "JUPITER 125 BSVI - DISC",
+      "JUPITER 125 BSVI DISC SXC U566",
+      "JUPITER 125 DRUM BSVI - ALLOY WHEEL",
+      "JUPITER 125 DRUM BSVI - SMW",
+      "JUPITER BSVI - AOL",
+      "JUPITER BSVI - SMW",
+      "JUPITER BSVI BASIC",
+      "JUPITER ZX BSVI - AOL - DRUM",
+      "JUPITER ZX BSVI \u00c2\u20ac\u201c ZX DRUM",
+      "JUPITER ZX DISC - BSVI - ISS",
+      "JUPITER ZX DISC - SXC BSVI",
+      "JUPITER ZX DRUM SXC BSVI",
+      "NTORQ 125 DISC - SUPER SQUAD EDITION BSVI",
+      "NTORQ 125 DISC \u00c2\u20ac\u201c RACE EDITION BSVI",
+      "NTORQ 125 XT BSVI",
+      "SCOOTY ZEST - BSVI",
+      "SCOOTY ZEST MATTE SERIES - BSVI",
+      "STARCITY PLUS ES BSVI \u00c2\u20ac\u201c MONO TONE",
+      "STARCITY PLUS ES DISC BSVI",
+      "STARCITY PLUS ES DT BSVI \u00c2\u20ac\u201c DUAL TONE",
+      "TVS APACHE RTR 160 4V - RM DISC BSVI",
+      "TVS APACHE RTR 160 4V - RM DRUM BSVI",
+      "TVS APACHE RTR 160 4V - RM SPL EDITION BSVI",
+      "TVS APACHE RTR 160 4V BSVI - U626",
+      "TVS IQUBE L43",
+      "TVS IQUBE S",
+      "TVS IQUBE S C45",
+      "TVS IQUBE UG",
+      "TVS JUPITER CLASSIC DISC BSVI",
+      "TVS NTORQ 125 DISC BSVI",
+      "TVS NTORQ 125 RACE XP BSVI",
+      "TVS RADEON 110 DUAL TONE BSVI",
+      "TVS RADEON 110 ES MAG BSVI",
+      "TVS RADEON 110 ES MAG REF BSVI",
+      "TVS RADEON BSVI DIGI DISC DUAL TONE",
+      "TVS RADEON BSVI DIGI DRUM DUAL TONE",
+      "TVS RADEON BSVI DIGI DRUM ISG",
+      "TVS RADEON BSVI DISC DUAL TONE",
+      "TVS RADEON DISC BSVI",
+      "TVS RAIDER DISC BSVI",
+      "TVS RAIDER DISC CONNECTED BSVI",
+      "TVS RAIDER DISC SS BSVI",
+      "TVS RAIDER DISC SSE BSVI",
+      "TVS RONIN 1CH BASE BSVI",
+      "TVS RONIN 1CH BASE PLUS BSVI",
+      "TVS RONIN 2CH MID BSVI",
+      "TVS RONIN 2CH MID NG REFRESH BSVI",
+      "TVS RONIN 2CH MID SPL BSVI",
+      "TVS SPORT ELS BSVI",
+      "TVS SPORT ES BSVI - U559",
+      "TVS SPORT KLS BSVI",
+      "TVS XL 100 COM ITS BSVI",
+      "TVS XL 100 COM KS BSVI",
+      "TVS XL 100 HD ITS BSVI",
+      "TVS XL 100 HD ITS BSVI - WINNER EDITION",
+      "TVS XL 100 HD ITS SPL EDITION BSVI",
+      "TVS XL 100 HD KS BSVI"
+    ],
+    "Model_Variant": [
+      "110CC",
+      "125CC",
+      "125CC DISC",
+      "125CC DRUM",
+      "160 DISC",
+      "160 DRUM",
+      "APACHE 180CC",
+      "APACHE RTR 310",
+      "EBIKE",
+      "RADEON",
+      "RAIDER",
+      "RONIN",
+      "RTR 200CC",
+      "SCOOTY",
+      "SPORT",
+      "STAR CITY PLUS",
+      "XL 100CC"
+    ],
+    "PAST_LOANS_ACTIVE": [
+      "NO_PAST_LOANS",
+      "PAST_LOANS_ACTIVE"
+    ]
+  },
+  "sanity_cv": {
+    "roc_auc": 0.7708,
+    "pr_auc": 0.1611
+  },
+  "age_policy": {
+    "rows_61_69": 1105,
+    "share_pct": 1.02,
+    "decline_rate_61_69_pct": 3.35,
+    "decline_rate_18_60_pct": 5.28,
+    "keep": {
+      "roc_auc": 0.7708,
+      "pr_auc": 0.1611,
+      "roc_auc_subset": 0.7591
+    },
+    "drop": {
+      "roc_auc": 0.7692,
+      "pr_auc": 0.1592,
+      "roc_auc_subset": 0.7471
+    }
+  },
+  "test_mode_rows": [
+    108423,
+    108423
+  ]
+}

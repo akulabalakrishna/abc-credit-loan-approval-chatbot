@@ -1,0 +1,37 @@
+[theme]
+base = "light"
+primaryColor = "#6D28D9"
+backgroundColor = "#F5F0FF"
+secondaryBackgroundColor = "#FFFFFF"
+textColor = "#18243B"
+borderColor = "#D7CBEA"
+baseRadius = "0.75rem"
+buttonRadius = "0.5rem"
+redColor = "#A33D4E"
+redBackgroundColor = "#F8E9EC"
+redTextColor = "#7D2536"
+greenColor = "#19724B"
+greenBackgroundColor = "#E5F4EB"
+greenTextColor = "#175037"
+yellowColor = "#9A590B"
+yellowBackgroundColor = "#FFF1D2"
+yellowTextColor = "#754205"
+font = "sans serif"
+
+[theme.sidebar]
+backgroundColor = "#101B35"
+secondaryBackgroundColor = "#1F2E4E"
+textColor = "#F5F0FF"
+borderColor = "#536181"
+linkColor = "#E2D2FF"
+primaryColor = "#8650D9"
+
+[client]
+toolbarMode = "minimal"
+
+[browser]
+gatherUsageStats = false
+
+[server]
+address = "127.0.0.1"
+fileWatcherType = "none"

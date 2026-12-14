@@ -1,0 +1,19 @@
+Day 4 run 2026-11-03 | train part 86,727 rows, 4,558 declined (5.26%) | pseudo-test untouched
+Lookups: 65 models (overall price 116,584), 13,313 pincodes, 399 3-digit areas -> ['vehicle_lookup.csv', 'pincode_tier_lookup.csv', 'lookup_meta.json']
+Pincode encoding comparison (all 9 questions):
+  pincode drop      ROC-AUC 0.7545 ± 0.0030 | PR-AUC 0.1464
+  pincode pin1_cat  ROC-AUC 0.7586 ± 0.0071 | PR-AUC 0.1528
+  pincode pin3_cat  ROC-AUC 0.7706 ± 0.0106 | PR-AUC 0.1583
+  pincode pin3_te   ROC-AUC 0.7672 ± 0.0070 | PR-AUC 0.1581
+  pincode pin_te    ROC-AUC 0.7560 ± 0.0058 | PR-AUC 0.1502
+  chosen: pin3_cat (3-digit prefix (category, rare -> OTHER))
+Forward selection: loaded from cache forward_selection_all.csv
+Full model (all 9) from compare_pincode 0.7706; last forward step 0.7706
+99% line 0.7629: smallest k with mean above it = 4; smallest k with mean - 1 SE above it = 5 -> k* = 5
+Chosen k*=5: ['down_payment', 'vehicle', 'pincode', 'age', 'past_loans'] -> ROC-AUC 0.7681 ± 0.0112, PR-AUC 0.1539; 99.67% of full 0.7706 (99% line 0.7629)
+Gender: full 0.7706 vs full+Gender 0.7705; chosen+Gender 0.7666
+Realism: true price 0.7681 vs lookup price 0.7637 (Δ -0.0044)
+SHAP (shap 0.51.0 TreeExplainer) share by question: down_payment 49.1%, pincode 25.2%, vehicle 14.3%, age 6.3%, past_loans 5.1%
+Permutation ROC-AUC drop: down_payment 0.1942±0.0136, pincode 0.0644±0.0106, vehicle 0.0160±0.0032, past_loans 0.0075±0.0031, age 0.0054±0.0027
+Questions asked (chat order): ['age', 'vehicle', 'down_payment', 'pincode', 'past_loans'] | X = 102 s
+Wrote reports/questions.md, pincode_encoding.csv, forward_selection(_all).csv, question_importance.csv, figures 15-16

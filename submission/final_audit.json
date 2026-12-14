@@ -1,0 +1,181 @@
+{
+  "verified_at": "2026-11-21T13:38:40.156163+00:00",
+  "website": "http://127.0.0.1:8501",
+  "website_listener_check": "200 ok",
+  "launch_python": "3.11.9",
+  "clean_environment": "Independent Python 3.11.9 environment with all 106 locked versions verified",
+  "archive": {
+    "verified_at": "2026-11-21T13:38:40.156163+00:00",
+    "archive_sha256": "816080afc3166d1f3344800533d1afeb474e5e78d4805a4f9a1fbcacc677f973",
+    "manifest_hashes_verified": true,
+    "private_file_exclusions_verified": true,
+    "clean_extraction": true,
+    "python": "3.11.9",
+    "venv": true,
+    "pip_check": "No broken requirements found.",
+    "pinned_dependency_versions_verified": 106,
+    "frozen_model_and_supplied_csv_hashes_verified": true,
+    "tests": "105 passed, 19 warnings in 29.01s",
+    "real_data_scenarios": [
+      {
+        "case": "approve",
+        "decision": "approve",
+        "probability": 0.018585035584063922,
+        "source": "model",
+        "verification_required": false,
+        "verification_codes": []
+      },
+      {
+        "case": "decline",
+        "decision": "decline",
+        "probability": 0.1765415139480126,
+        "source": "model",
+        "verification_required": false,
+        "verification_codes": []
+      },
+      {
+        "case": "approve_with_verification",
+        "decision": "approve",
+        "probability": 0.04449198060965277,
+        "source": "policy+model",
+        "verification_required": true,
+        "verification_codes": [
+          "NO_OWN_INCOME"
+        ]
+      }
+    ],
+    "streamlit_health": true,
+    "chrome_browser": {
+      "browser": "Chrome 157.0.8103.79",
+      "runs": [
+        {
+          "case": "approve",
+          "viewport": "1440x900",
+          "submit_to_result_ms": 278.4,
+          "suite_active_around_measurement": null
+        },
+        {
+          "case": "decline",
+          "viewport": "1440x900",
+          "submit_to_result_ms": 229.8,
+          "suite_active_around_measurement": null
+        },
+        {
+          "case": "approve_with_verification",
+          "viewport": "1440x900",
+          "submit_to_result_ms": 245.3,
+          "suite_active_around_measurement": null
+        },
+        {
+          "case": "approve",
+          "viewport": "390x844",
+          "submit_to_result_ms": 226.1,
+          "suite_active_around_measurement": null
+        },
+        {
+          "case": "decline",
+          "viewport": "390x844",
+          "submit_to_result_ms": 246.8,
+          "suite_active_around_measurement": null
+        },
+        {
+          "case": "approve_with_verification",
+          "viewport": "390x844",
+          "submit_to_result_ms": 229.2,
+          "suite_active_around_measurement": null
+        }
+      ],
+      "audit_rows_verified": 6,
+      "history": "Collapsed by default. Opening the panel showed the masked transcript in all six journeys.",
+      "admin": "Signed-out data hidden, wrong password rejected, masked sessions and internal metrics visible after sign-in."
+    },
+    "passed": true
+  },
+  "archive_manifest_entries": 159,
+  "report": "reports/report_final.docx",
+  "word_visual_qa": {
+    "status": "passed",
+    "page_count": 5,
+    "docx_sha256": "f7073b070034455b41f61f82b2e7fdb68135d9ea622d7cb47d4fc376be8a6db5",
+    "pdf": "reports/report_final.pdf",
+    "pdf_sha256": "87541649fd9f672ee97c8a90884587f69b2b958d1c0daab970fcc119b823cd30",
+    "renderer": "Microsoft Word COM export (src/render_report.ps1), rasterised with PyMuPDF at 80 dpi",
+    "inspection": "Inspected all five rendered pages after adding the benchmark-compliance table and the reachability paragraph; no split rows, clipped cells or overflow.",
+    "verified_at": "2026-11-21T13:24:58.264099+00:00"
+  },
+  "timing_comparison": "reports/browser_timing_profile.json",
+  "timing_summary": "reports/browser_timing_method.md",
+  "final_smoke_browser": {
+    "count": 6,
+    "median_ms": 262.5,
+    "range_ms": [
+      229.2,
+      295.7
+    ],
+    "met_2000_ms": 6,
+    "above_2000_ms": []
+  },
+  "released_browser_within_2000_ms": {
+    "workspace": "18/18",
+    "clean_zip_with_pytest": "18/18",
+    "all_later": "30/30"
+  },
+  "history_rendering_trial": "Reverted after no gain in two-second pass count and higher first-submit medians in both test conditions.",
+  "internal_fit_reproduction": {
+    "rows": 21682,
+    "max_probability_delta": 0,
+    "matching_binary_decisions": 21682
+  },
+  "protected_source_and_model_hashes_match": true,
+  "demo_video": {
+    "path": "submission/demo.webm",
+    "sha256": "d614bdb36da50936a9390c0659b8f4e2a8becc560b25bc7e6fc649a0b4a24665",
+    "duration_seconds": 53.6,
+    "verification": "reports/demo_video_verification.json"
+  },
+  "pending": [
+    "Five first-time participant sessions including a narrow viewport for X = 120 s and Y = 2 s. Sample count 0, completion estimate 102 s.",
+    "Official test CSV and exact output specification, or confirmation of private examiner scoring. Benchmark criteria and labels or examiner scores for official metrics.",
+    "Live viva and examiner feedback."
+  ],
+  "watcher_validation": "reports/browser_watcher_validation.json",
+  "watcher_release_config": {
+    "fileWatcherType": "none",
+    "runtime_effect": "Automatic source reloading is disabled; restart Streamlit after source edits."
+  },
+  "watcher_automatic_baseline_within_2000_ms": {
+    "workspace": "17/18",
+    "clean_zip_with_pytest": "16/18"
+  },
+  "workspace_browser_2026_11_21": {
+    "url": "http://127.0.0.1:8501",
+    "root_status": 200,
+    "health": "200 ok",
+    "runs_ms": [
+      229.8,
+      195.7,
+      229.9,
+      212.6,
+      228.9,
+      211.8
+    ],
+    "median_ms": 220.75,
+    "max_ms": 229.9,
+    "met_2000_ms": 6,
+    "checks": "decision text + Next steps + expected verification panel rendered for approve, decline, approve_with_verification at 1440x900 and 390x844"
+  },
+  "pii_scan_2026_11_21": {
+    "sqlite_text_cells": 446,
+    "sqlite_hits": 0,
+    "zip_text_files": 123,
+    "zip_applicant_pii_hits": 0,
+    "zip_pattern_matches_triaged": "app/pii.py docstring example emails; amounts; manifest byte sizes; dry-run fake pincode 999999; supplied-data pincode frequency table in reports/audit_profile.json"
+  },
+  "note_2026_11_21": "final_smoke_browser (median 262.5 ms) is the 2026-11-20 release smoke and is the figure cited in the report; today's clean-extraction Chrome runs are in archive.chrome_browser.",
+  "presentation": {
+    "path": "reports/ABC_Credit_Loan_Approval_Chatbot_Final.pptx",
+    "slides": 13,
+    "sha256": "c0287b64cea976d4a547940ac3ba616abe54aff7bc23375ed75795b43e52185c",
+    "text_pii_pattern_hits": 0
+  }
+}

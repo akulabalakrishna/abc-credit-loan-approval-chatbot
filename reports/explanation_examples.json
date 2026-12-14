@@ -1,0 +1,157 @@
+[
+ {
+  "probability":0.1001,
+  "LTV":88.0,
+  "Loan_Amount":106500.0,
+  "past_loans":"NO_PAST_LOANS",
+  "customer_reasons":[
+   "The loan covers a high share of the vehicle's price; a larger down payment would help.",
+   "Loans for this vehicle model have needed extra checks more often in the past.",
+   "The loan amount is large compared with loans we usually approve."
+  ],
+  "internal_reasons":[
+   "LTV \/ down payment (+0.83 log-odds)",
+   "Vehicle model (+0.18 log-odds)",
+   "Age (+0.15 log-odds)"
+  ]
+ },
+ {
+  "probability":0.0179,
+  "LTV":71.3,
+  "Loan_Amount":74132.0,
+  "past_loans":"PAST_LOANS_ACTIVE",
+  "customer_reasons":[
+   "Your overall application profile compared with similar past applications.",
+   "How applications with similar details have been assessed before.",
+   "The combination of loan details you provided."
+  ],
+  "internal_reasons":[
+   "Location (pincode area \/ tier) (+0.48 log-odds)",
+   "Age (+0.08 log-odds)"
+  ]
+ },
+ {
+  "probability":0.0617,
+  "LTV":83.5,
+  "Loan_Amount":103600.0,
+  "past_loans":"NO_PAST_LOANS",
+  "customer_reasons":[
+   "The loan amount is large compared with loans we usually approve.",
+   "The loan covers a high share of the vehicle's price; a larger down payment would help.",
+   "Loans for this vehicle model have needed extra checks more often in the past."
+  ],
+  "internal_reasons":[
+   "Loan amount (+0.16 log-odds)",
+   "Location (pincode area \/ tier) (+0.15 log-odds)",
+   "LTV \/ down payment (+0.14 log-odds)"
+  ]
+ },
+ {
+  "probability":0.0108,
+  "LTV":80.8,
+  "Loan_Amount":117861.0,
+  "past_loans":"PAST_LOANS_ACTIVE",
+  "customer_reasons":[
+   "The loan amount is large compared with loans we usually approve.",
+   "Your overall application profile compared with similar past applications.",
+   "How applications with similar details have been assessed before."
+  ],
+  "internal_reasons":[
+   "Loan amount (+0.14 log-odds)",
+   "Age (+0.05 log-odds)"
+  ]
+ },
+ {
+  "probability":0.0179,
+  "LTV":72.6,
+  "Loan_Amount":117758.0,
+  "past_loans":"PAST_LOANS_ACTIVE",
+  "customer_reasons":[
+   "The loan amount is large compared with loans we usually approve.",
+   "Your overall application profile compared with similar past applications.",
+   "How applications with similar details have been assessed before."
+  ],
+  "internal_reasons":[
+   "Location (pincode area \/ tier) (+0.81 log-odds)",
+   "Loan amount (+0.14 log-odds)"
+  ]
+ },
+ {
+  "probability":0.0155,
+  "LTV":74.5,
+  "Loan_Amount":55507.0,
+  "past_loans":"NO_PAST_LOANS",
+  "customer_reasons":[
+   "We could not see an existing loan that shows your repayment track record.",
+   "Your overall application profile compared with similar past applications.",
+   "How applications with similar details have been assessed before."
+  ],
+  "internal_reasons":[
+   "Past loans active (+0.11 log-odds)"
+  ]
+ },
+ {
+  "probability":0.0133,
+  "LTV":72.9,
+  "Loan_Amount":114300.0,
+  "past_loans":"NO_PAST_LOANS",
+  "customer_reasons":[
+   "The loan amount is large compared with loans we usually approve.",
+   "We could not see an existing loan that shows your repayment track record.",
+   "Your overall application profile compared with similar past applications."
+  ],
+  "internal_reasons":[
+   "Loan amount (+0.15 log-odds)",
+   "Age (+0.10 log-odds)",
+   "Past loans active (+0.06 log-odds)"
+  ]
+ },
+ {
+  "probability":0.0116,
+  "LTV":75.3,
+  "Loan_Amount":113594.0,
+  "past_loans":"NO_PAST_LOANS",
+  "customer_reasons":[
+   "The loan amount is large compared with loans we usually approve.",
+   "We could not see an existing loan that shows your repayment track record.",
+   "Loans for this vehicle model have needed extra checks more often in the past."
+  ],
+  "internal_reasons":[
+   "Loan amount (+0.10 log-odds)",
+   "Past loans active (+0.05 log-odds)",
+   "Vehicle model (+0.02 log-odds)"
+  ]
+ },
+ {
+  "probability":0.0232,
+  "LTV":76.3,
+  "Loan_Amount":119210.0,
+  "past_loans":"NO_PAST_LOANS",
+  "customer_reasons":[
+   "The loan amount is large compared with loans we usually approve.",
+   "Loans for this vehicle model have needed extra checks more often in the past.",
+   "We could not see an existing loan that shows your repayment track record."
+  ],
+  "internal_reasons":[
+   "Loan amount (+0.23 log-odds)",
+   "Age (+0.12 log-odds)",
+   "Vehicle model (+0.10 log-odds)"
+  ]
+ },
+ {
+  "probability":0.1266,
+  "LTV":94.8,
+  "Loan_Amount":87112.0,
+  "past_loans":"NO_PAST_LOANS",
+  "customer_reasons":[
+   "The loan covers a high share of the vehicle's price; a larger down payment would help.",
+   "We could not see an existing loan that shows your repayment track record.",
+   "The loan amount is large compared with loans we usually approve."
+  ],
+  "internal_reasons":[
+   "LTV \/ down payment (+1.48 log-odds)",
+   "Past loans active (+0.21 log-odds)",
+   "Loan amount (+0.05 log-odds)"
+  ]
+ }
+]

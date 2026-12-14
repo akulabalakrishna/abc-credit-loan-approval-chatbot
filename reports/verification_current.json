@@ -1,0 +1,61 @@
+{
+  "verified_at": "2026-11-18T07:19:25.226Z",
+  "python": "3.11.9",
+  "command": ".venv/Scripts/python.exe -B -m pytest -q --disable-warnings",
+  "tests_passed": 103,
+  "warnings": 19,
+  "duration_seconds": 51.83,
+  "real_data_scenarios": [
+    {
+      "case": "approve",
+      "decision": "approve",
+      "probability": 0.018585035584063922,
+      "source": "model",
+      "verification_required": false,
+      "verification_codes": []
+    },
+    {
+      "case": "decline",
+      "decision": "decline",
+      "probability": 0.1765415139480126,
+      "source": "model",
+      "verification_required": false,
+      "verification_codes": []
+    },
+    {
+      "case": "approve_with_verification",
+      "decision": "approve",
+      "probability": 0.04449198060965277,
+      "source": "policy+model",
+      "verification_required": true,
+      "verification_codes": [
+        "NO_OWN_INCOME"
+      ]
+    }
+  ],
+  "pre_post_scenario_match": true,
+  "frozen_artifacts_verified": true,
+  "protected_file_sha256": {
+    "models/lookup_meta.json": "f50ca5bdfb503c52b351e61c2d5987bbd36bf128ee38a22889b72dde5014745d",
+    "models/metadata.json": "c277d4ca8b462c184af1c17d20c634d327fbf3f50b352fba7aa011b1633bf744",
+    "models/model.joblib": "948bc1b7438f43f8d750775ef6d29948d8d5c12dcceafd21fec7b3af59fcc39c",
+    "models/model_80pct.joblib": "b337a0025b908acfdb11677cbc1f423253b39d93bf0a6844f4c5262f53166df7",
+    "models/pincode_tier_lookup.csv": "169d272fb6171e285bd7aec864ae4356d829d540a27f3d0d477c71b34da4048a",
+    "models/vehicle_lookup.csv": "be19c3487832df43c1231679829b1088e55cd12c24114f5ca09ec6fdb4b40a6d",
+    "data/training_data.csv": "5b0d329d9ebaaa81ab0e030f7d97093cc4d27be8eadbefba5f7436985446fd6b",
+    "data/split_ids.json": "141e1237752c10f42c54db358d5cdc47dc8e34833d68c93dc07434eb3c5a7bec",
+    "data/predictions_pseudo_test.csv": "fdfc0d9a788fe69034a07b99c7a12b03e0c8962cfaaa3689a8ee09994ad2c388",
+    "app/scorer.py": "49f58cdc2affc4385f060a0eb82150f383fff7a0a9587b706b823b5dbdbebf63",
+    "app/policy.py": "ce1b0276bfb111489171e6c7f292d955fca30707fb95bc97dead216ef9245d32",
+    "src/clean.py": "2c6f97e58812b70e219cfa580f4a531a68b92a956830dbcd720e567498f5156e",
+    "src/features.py": "49d449acb965105b2c3d6f4f40963a883d572fa2b36ba8caee48c94a4d5acdfd"
+  },
+  "browser": "reports/browser_verification.json",
+  "audit": "SQLite",
+  "reproduction": {
+    "internal_fit_rows": 86727,
+    "website_fit_rows": 108409,
+    "output": "Independent scratch directories",
+    "resampling": false
+  }
+}

@@ -1,0 +1,16 @@
+rank,field,cv_auc,mutual_info,iv,iv_strength,levels
+1,LTV,0.7323,0.01767,0.8072,very strong (>0.5: check leakage/cardinality),6618
+2,Pincode,0.6501,0.06073,0.886,very strong (>0.5: check leakage/cardinality),13999
+3,Loan_Amount,0.6171,0.00719,0.1933,medium,51619
+4,Model_Description,0.5638,0.00201,0.082,weak,69
+5,Model_Variant,0.5619,0.00145,0.0599,weak,19
+6,Make_Code,0.558,0.00138,0.0567,weak,13
+7,PAST_LOANS_ACTIVE,0.5495,0.00099,0.0403,weak,2
+8,Age,0.5413,0.00182,0.0199,useless,52
+9,Product_Code,0.5277,0.00047,0.0206,weak,4
+10,Qualifications,0.525,0.00025,0.0102,useless,7
+11,Net_salary,0.5219,0.00193,0.0081,useless,740
+12,Employment_Type,0.5137,0.00022,0.0101,useless,9
+13,Final_Tier,0.5116,0.00017,0.0067,useless,8
+14,Resident_Type,0.5026,2e-05,0.0007,useless,4
+15,Gender,0.5007,0.0,0.0,useless,2

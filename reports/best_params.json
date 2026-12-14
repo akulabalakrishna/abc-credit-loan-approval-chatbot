@@ -1,0 +1,26 @@
+{
+  "params": {
+    "learning_rate": 0.019345293202113298,
+    "num_leaves": 109,
+    "min_child_samples": 354,
+    "colsample_bytree": 0.40735262280448103,
+    "subsample": 0.6337613714084126,
+    "reg_alpha": 0.004450623780313835,
+    "reg_lambda": 0.004998641463059384,
+    "min_split_gain": 0.2659693896106381,
+    "cat_smooth": 12.612995169745496,
+    "min_data_per_group": 101
+  },
+  "value": 0.17376887630219176,
+  "roc_auc": 0.7822105923327918,
+  "best_iters": [
+    193,
+    88,
+    173,
+    152,
+    210
+  ],
+  "n_trials": 60,
+  "n_pruned": 20,
+  "imbalance": "none"
+}

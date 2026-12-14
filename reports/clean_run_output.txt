@@ -1,0 +1,29 @@
+Training prep log: {'rows_in': 108423, 'blank_rows_dropped': 1, 'missing_or_invalid_target_dropped': 0, 'exact_duplicates_dropped': 13, 'conflicting_label_rows_kept': 6, 'rows_out': 108409, 'declined_out': 5698}
+
+Learned caps: {'Loan_Amount': (32389.0, 152076.36000000028), 'Net_salary': (15000.0, 100000.0)}
+Learned medians: {'Age': 32.0, 'Loan_Amount': 90074.0, 'LTV': 81.34, 'Net_salary': 30000.0}
+  Qualifications: 6 kept levels
+  Employment_Type: 7 kept levels
+  Gender: 2 kept levels
+  Product_Code: 4 kept levels
+  Resident_Type: 3 kept levels
+  Final_Tier: 7 kept levels
+  Make_Code: 11 kept levels
+  Model_Description: 67 kept levels
+  Model_Variant: 17 kept levels
+  PAST_LOANS_ACTIVE: 2 kept levels
+
+Transformed training frame: (108409, 21), NaN in features: 0
+OTHER counts: {'Employment_Type': 8, 'Make_Code': 9, 'Model_Description': 164, 'Model_Variant': 37}
+MISSING counts: {'Qualifications': 23, 'Employment_Type': 25, 'Resident_Type': 17, 'Final_Tier': 22, 'Make_Code': 3, 'Model_Description': 3, 'Model_Variant': 3}
+Flags: {'Age_is_missing': 17, 'Loan_Amount_is_missing': 0, 'LTV_is_missing': 65, 'Net_salary_is_missing': 647, 'Age_outside_policy': 1105}
+
+Test mode: 108,423 rows in -> 108,423 out; IDs identical and in order: True
+
+Sanity CV (DataCleaner + HistGB, 5-fold) ...
+   {'roc_auc': 0.7708, 'pr_auc': 0.1611}
+
+61-69 age comparison (5-fold CV, drop = train without 61-69, score on all rows) ...
+   {'rows_61_69': 1105, 'share_pct': 1.02, 'decline_rate_61_69_pct': 3.35, 'decline_rate_18_60_pct': 5.28, 'keep': {'roc_auc': 0.7708, 'pr_auc': 0.1611, 'roc_auc_subset': 0.7591}, 'drop': {'roc_auc': 0.7692, 'pr_auc': 0.1592, 'roc_auc_subset': 0.7471}}
+
+Wrote C:\Mini_Project agentic ai ASS-1\reports\data_issues.md and C:\Mini_Project agentic ai ASS-1\reports\clean_summary.json

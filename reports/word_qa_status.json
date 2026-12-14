@@ -1,0 +1,10 @@
+{
+  "status": "passed",
+  "page_count": 5,
+  "docx_sha256": "11d58944a928d32b8428509ef3c0b7ac887cf3fa734eaafe4a79baacbd06cec0",
+  "pdf": "reports/report_final.pdf",
+  "pdf_sha256": "88526e0c89d817eb733d0801950854dc29aca86c42481959da4f4965eacc813e",
+  "renderer": "Microsoft Word COM export (src/render_report.ps1), rasterised with PyMuPDF at 80 dpi",
+  "inspection": "Inspected all five rendered pages after adding the accuracy-push challenger paragraph (page 3); no split rows, clipped cells or overflow.",
+  "verified_at": "2026-11-21T21:25:04.682801+00:00"
+}
